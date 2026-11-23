@@ -1,4673 +1,1047 @@
-Politique de protection des Données àcaractère personnel
+_Documents_ juridiques
+======================
 
 Patients
 
+Politique de protection des Données à caractère _personnel_
 
+Sommaire
 
-Version : July 2026
+*   Version précédente de la Politique de protection des Données à caractère personnel
+    
+*   Introduction
+    
+*   01.Quel est l’objectif de la politique ?
+    
+*   02.Comment recueillons-nous vos données à caractère personnel ?
+    
+*   03.Quelles sont les conditions relatives à l'utilisation de vos données à caractère personnel ?
+    
+    *   1\. Nécessité de la collecte
+    *   2\. Durées de conservation
+    
+*   04.Que fait Doctolib de vos données à caractère personnel ?
+    
+    *   Gestion de votre Compte Utilisateur
+    *   Fourniture d'informations sur votre Compte Utilisateur
+    *   Recherche d'Acteurs de santé sur la Plateforme
+    *   Fourniture d'un service de carte
+    *   Partage de vos prescriptions et de celles de vos proches
+    *   Fonctionnement du service de téléconsultation
+    *   Communications sur les services
+    *   Affichage de contenus publicitaires de santé et de prévention
+    *   Mesure de performance des publicités sur des sites tiers
+    *   Informations et recommandations de santé adaptées à votre profil
+    *   Détermination de l’éligibilité et adaptation des services disponibles
+    *   Centralisation et organisation de l’historique de santé
+    *   Fourniture d’un accompagnement santé adapté à vos besoins et ceux de vos proches
+    *   Gestion de l’abonnement aux services payants (Doctolib+)
+    *   Recherches et études ; développement et amélioration des services ; production de statistiques ; anonymisation des données
+    *   Support Utilisateur
+    *   Réclamations et demandes de droits
+    *   Réalisation d'enquêtes volontaires
+    *   Prévention et lutte contre la fraude informatique
+    
+*   05.Que fait Doctolib de vos données à caractère personnel en tant que sous-traitant pour le compte des acteurs de santé ?
+    
+    *   Fourniture d’un Service de gestion des rendez-vous et de l’agenda
+    *   Fourniture d’un Service d’assistant téléphonique virtuel
+    *   Fourniture d’un Service de Téléconsultation
+    *   Fourniture d’un Service de Messagerie Patients
+    *   Mise à disposition d’un logiciel de gestion de cabinet
+    *   Fourniture d’un Service d’assistant de consultation
+    *   Fourniture d’un Service de gestionnaire de tâches intelligent
+    *   Mise à disposition du Lecteur Doctolib
+    *   Fourniture d’un Service de messagerie
+    *   Fourniture d’un Service de gestion des documents et formulaires
+    *   Fourniture d’un Service de transmission de prescriptions
+    *   Fourniture d’un Service de pré-admission
+    *   Fourniture d’un Service de dictée médicale
+    *   Fourniture d’un Service de réseau organisationnel privé (Doctolib Connect)
+    *   Fourniture d’un Service de paiement en ligne
+    *   Fourniture du service de gestion du parcours de soins des Patients via les Services Doctolib, le cas échéant
+    *   Réclamations et demandes de droits des Patients
+    *   Envoi d’informations et de recommandations aux Patients et leurs Proches
+    *   Gestion de l’agenda et de la prise en charge des Patients en cas de crise sanitaire
+    
+*   06.À qui Doctolib transmet-elle vos données à caractère personnel ?
+    
+*   07.Quels sont vos droits sur vos données à caractère personnel ?
+    
+    *   1\. Vos droits
+    *   2\. Comment exercer vos droits
+    
+*   08.Comment Doctolib protège-t-elle vos données?
+    
+*   09.Et concernant les cookies ?
+    
+*   10.Doctolib utilise-t-elle des réseaux sociaux et des sites tiers ?
+    
+*   11.Quelles sont les conditions d’application de la politique ?
+    
+*   12.Comment contacter Doctolib pour des questions liées au données à caractère personnel ?
+    
 
+Jusqu'au 18 décembre 2026, une période de transition s’applique. Si les nouveaux choix relatifs à l’Historique de santé et à l’Accompagnement santé ne vous ont pas encore été présentés dans l’application, consultez la [version précédente de la Politique de protection des données](https://media.doctolib.com/image/upload/v1784279673/legal/B2C-Privacy_Policy-July26-FR.docx_1.pdf).
 
+Dernière mise à jour : Novembre 2026
 
 INTRODUCTION
+------------
 
+_Les termes utilisés dans la présente Politique de protection des données à caractère personnel (ci-après “Politique”) avec des majuscules et non autrement définis dans la Politique ont la définition et/ou le sens qui leur est attribuée par le RGPD._
 
+**Les informations relatives à notre santé sont personnelles et doivent être traitées et protégées avec le plus grand soin.**
 
-Les informations relatives à notre santé sont personnelles et doivent être traitées et protégéesavec le plus grand soin.
+**Le respect de la vie privée est un droit fondamental et l’une de nos valeurs essentielles chez Doctolib.**
 
+**A cet égard, nous respectons la réglementation française et européenne et, en particulier le Règlement (UE) général sur la protection des données du 27 avril 2016 (“RGPD”) et la Loi Informatique et Libertés du 6 janvier 1978 modifiée (“LIL”).**
 
+**Nous travaillons avec les autorités en charge de la protection des données, au niveau européen et pour chaque pays où nous sommes implantés, avec les acteurs publics responsables de l’organisation du système de santé, ainsi qu’avec l’ensemble des représentants des patients, des acteurs de la santé, des professionnels de santé et des établissements de santé. Nous nous assurons du respect de nos obligations en matière de protection des Données à caractère personnel et Données de santé.**
 
-Le respect de la vie privée est un droit fondamental et l’une des valeurs essentielles de Doctolib.
+**Nous disposons d’une équipe dédiée à la protection des Données à caractère personnel, incluant notamment un délégué à la protection des données, une équipe de sécurité, une équipe juridique et des ingénieurs spécialisés en protection des données.**
 
+**Les Données à caractère personnel (y compris de santé) des patients et des professionnels de santé tels que définis par leur professions dans le Code de la santé publique, ci-après les “Professionnels de santé”) qui utilisent les services Doctolib sont hébergées au sein de l’Union européenne par des hébergeurs agréés. Ces hébergeurs sont certifiés par le label français “Hébergeur de Données de Santé" ("HDS") conformément à la loi et aux normes établies par l'Agence du Numérique en Santé (“ANS"), en concertation avec la Commission nationale de l'informatique et des libertés (“CNIL"), l’autorité française de protection des données.**
 
+**Nos hébergeurs sont également certifiés par les principales normes internationales, dont ISO/IEC 27001, et sont audités chaque année par un organisme indépendant. Leurs centres de données bénéficient d'une sécurité physique 24h/24 et 7j/7 et de mesures de protection technologiques parmi les plus avancées au monde.**
 
-Doctolib s’engage à respecter la réglementation française et européenne sur la protection desDonnées à caractère personnel, en particulier le Règlement (UE) général sur la protection desdonnées du 27 avril 2016 (“RGPD”) et la Loi Informatique et Libertés du 6 janvier 1978 modifiée(“LIL”).
+**Pour plus d’informations sur nos engagements pour protéger vos Données à caractère personnel, vous pouvez consulter notre** [**page dédiée**](https://about.doctolib.fr/confidentialite/)**.**
 
+Cette Politique s’applique à vous, utilisateur, qui accédez, naviguez et utilisez le site ou l’application (“Plateforme”), ou utilisez les services que nous vous proposons sur notre Plateforme. Cette Politique vous éclaire sur l’utilisation et la protection de vos Données à caractère personnel. Pour plus de transparence, cette Politique énumère également en Section 5 les principaux traitements pour lesquels Doctolib agit comme Sous-traitant.
 
+01QUEL EST L’OBJECTIF DE LA POLITIQUE ?
+---------------------------------------
 
-Nous travaillons avec les autorités en charge de la protection des données, au niveau européenet pour chaque pays où nous sommes implantés, avec les acteurs publics responsables del’organisation du système de santé, ainsi qu’avec l’ensemble des représentants des patients,des acteurs de la santé, des professionnels de santé et des établissements de santé, pour nousassurer que nous respectons l’intégralité de nos obligations légales en matière de protectiondes Données à caractère personnel et Données de santé.
+Doctolib peut agir soit en tant que Responsable de traitement soit en tant que Sous-traitant.
 
+Nous sommes Responsable de traitement quand nous agissons pour notre propre compte et décidons des finalités d’usage de vos Données à caractère personnel.
 
+Exemples:
 
-Doctolib dispose d’une équipe dédiée à la protection des Données à caractère personnel,incluant notamment un Délégué à la Protection des Données, une équipe de sécurité, uneéquipe juridique et des ingénieurs spécialisés en protection des données.
+*   Doctolib en tant que Responsable de traitement : nous sommes Responsable de traitement lorsque vous créez votre espace personnel sur la Plateforme vous permettant d’utiliser nos services (“Compte Utilisateur” ou "Compte").
+*   Doctolib en tant que Sous-traitant : le Professionnel de santé est le Responsable de traitement lorsqu’il vous envoie des rappels de rendez-vous. Dans ce cas, Doctolib intervient en tant que Sous-traitant pour le compte du Professionnel de santé.
 
+Que ce soit en tant que Responsable du traitement ou en tant que Sous-traitant, nous prenons les mesures appropriées pour garantir la protection et la confidentialité de vos Données à caractère personnel.
 
+02COMMENT RECUEILLONS-NOUS VOS DONNÉES À CARACTÈRE PERSONNEL ?
+--------------------------------------------------------------
 
-Les Données à caractère personnel (y compris de santé) des Patients et des Professionnels desanté qui utilisent les services Doctolib sont hébergées au sein de l’Union européenne par unhébergeur agréé. Cet hébergeur est certifié par le label français "HDS" ("Hébergeur de Donnéesde Santé") conformément à la loi et aux normes établies par l'ANS ("Agence du Numérique enSanté"), en concertation avec la CNIL ("Commission nationale de l'informatique et des libertés"),l’autorité française de protection des données.
+Doctolib traite des Données à caractère personnel recueillies :
 
+*   Directement auprès de vous: par exemple lors de la création de votre Compte Utilisateur ou de l’utilisation des services sur notre Plateforme, via les formulaires de contact, à l’occasion d’évènements, lors des échanges par mail ou téléphone avec nous, ou encore lorsque vous naviguez sur la Plateforme, notamment via l’utilisation de cookies [Consulter la Politique en matière de cookies](https://doctolib.legal/Cookie_Policy_FR_B2C).
+*   Auprès des professionnels de santé ou professionnels directement ou indirectement impliqués dans votre prise en charge sanitaire ou médico-sociale (ensemble les “Acteurs de santé”): lorsqu’ils utilisent nos services, ces derniers peuvent entrer vos Données à caractère personnel dans la Plateforme, que vous possédiez ou non un Compte Utilisateur. Dans ce cas, vos Données à caractère personnel sont collectées par les Acteurs de santé.
+*   Auprès de vos proches: les utilisateurs peuvent ajouter des proches à leur Compte Utilisateur. Dans ce cas, vos Données à caractère personnel sont initialement collectées par ces utilisateurs.
 
-
-Nos hébergeurs sont également certifiés par les principales normes internationales, dontISO/IEC 27001, et sont audités chaque année par un organisme indépendant. Leurs centres dedonnées bénéficient d'une sécurité physique 24h/24 et 7j/7 et de mesures de protectiontechnologiques parmi les plus avancées au monde.
-
-
-
-Pour plus d’informations sur les engagements pris par Doctolib pour protéger les Données à
-
-caractère personnel des Utilisateurs, vous pouvez consulter notre page dédiée.
-
-1. DÉFINITIONS
-
-
-
-Les termes utilisés dans la présente Politique de protection des données à caractère personnel
-
-(ci-après “Politique”) avec des majuscules ont été définis ici.
-
-
-
-En cas de contradiction entre les termes définis dans la présente Politique et les termes dudocuments “Définitions”, les termes de la Politique prévalent.
-
-
-
-2\. QUEL EST L’OBJECTIF DE LA POLITIQUE?
-
-
-
-Au regard du RGPD, Doctolib peut agir soit en tant que Responsable de traitement soit en tant queSous-traitant.
-
-
-
-Doctolib agit comme Responsable de traitement lorsqu’elle agit pour son propre compte etdécide pour quelles finalités vos Données à caractère personnel sont utilisées, par exemplelorsque vous créez votre Compte Utilisateur. À l’inverse, l’Acteur de santé est le Responsable detraitement lorsqu’il détermine les finalités pour lesquelles il utilise vos Données à caractèrepersonnel dans le cadre de l’utilisation de nos Services. Cela inclut, par exemple, la gestion devotre prise de rendez-vous si vous n'avez pas de Compte Utilisateur, ou l'envoi de rappels derendez-vous. Dans ce cas, Doctolib intervient en tant que Sous-traitant pour le compte de l’Acteurde santé.
-
-
-
-Que ce soit en tant que Responsable du traitement ou en tant que Sous-traitant, Doctolib prendles mesures appropriées pour garantir la protection et la confidentialité des Données à caractèrepersonnel qu'elle détient ou traite, conformément aux dispositions du RGPD et aux lois nationalesapplicables.
-
-
-
-Cette Politique s’applique aux Visiteurs de la Plateforme, aux Utilisateurs, à leurs Proches et auxPatients (collectivement ci-après nommés “vous”). La présente Politique vise à vous éclairer surl’utilisation et la protection de vos Données à caractère personnel par Doctolib, en sa qualité deResponsable de traitement. Pour plus de transparence, cette Politique énumère également enSection 6 les principaux traitements pour lesquels Doctolib agit comme Sous-traitant de l’Acteurde santé.
-
-
-
-3\. DE QUELLE MANIÈRE DOCTOLIB RECUEILLE-T-ELLEVOS DONNÉES À CARACTÈRE PERSONNEL ?
-
-
-
-Les Données à caractère personnel traitées par Doctolib proviennent de différentes sources.
-
-
-
-1\. Données à caractère personnel directement recueillies auprès de vous
-
-
-
-Doctolib est susceptible de traiter les Données à caractère personnel fournies directement parvous (i) lors de la création de votre Compte Utilisateur ou de l’utilisation des Services Doctolib, (ii)via les formulaires de contact ou tout autre document disponibles en ligne sur la PlateformeDoctolib ou fournis à l’occasion d’évènements (iii) lors des échanges par mail ou téléphone avecDoctolib.
-
-
-
-2\. Données à caractère personnel collectées de sources publiques ou auprès de tiers
-
-Doctolib est susceptible de collecter vos Données à caractère personnel auprès de tiers.
-
-
-
-Acteurs de santé : lorsqu’ils utilisent les Services Doctolib, ces derniers peuvent directemententrer vos Données à caractère personnel dans la Plateforme Doctolib que vous possédiez ounon un Compte Utilisateur. Dans ce cas, vos Données à caractère personnel sont collectées parles Acteurs de santé.
-
-
-
-Utilisateurs : les Utilisateurs peuvent ajouter des Proches à leur Compte Utilisateur. Dans ce cas,vos Données à caractère personnel sont collectées par ces Utilisateurs.
-
-
-
-3\. Données à caractère personnel que Doctolib collecte automatiquement lors de l’utilisation desServices et/ou de la Plateforme
-
-
-
-Doctolib peut être amenée à recueillir automatiquement vos Données à caractère personnel lorsde l’utilisation des Services et navigation sur la Plateforme Doctolib. Cette collecte automatiquepeut notamment se faire via l’utilisation de cookies et autres traceurs.
-
-
-
-Pour plus d’informations, vous pouvez consulter notre Politique en matière de cookies disponiblesur la Plateforme Doctolib.
-
-
-
-4\. QUELLES SONT LES CONDITIONS RELATIVES ÀL'UTILISATION DE VOS DONNÉES À CARACTÈREPERSONNEL ?
-
-
+03QUELLES SONT LES CONDITIONS RELATIVES À L'UTILISATION DE VOS DONNÉES À CARACTÈRE PERSONNEL ?
+----------------------------------------------------------------------------------------------
 
 1\. Nécessité de la collecte
+----------------------------
 
-
-
-Lors de son utilisation de la Plateforme Doctolib, vous pouvez être amené à communiquer àDoctolib certaines Données à caractère personnel nécessaires à la fourniture des ServicesDoctolib. Si vous ne souhaitez pas communiquer ces informations, ou si vous vous opposez àleur utilisation par Doctolib, il se peut que vous ne puissiez pas accéder à certaines parties de laPlateforme ou des Services et que Doctolib soit dans l’impossibilité de répondre à votredemande.
-
-
+Nous ne collectons que les Données à caractère personnel strictement nécessaires à la fourniture de nos services. Si vous ne souhaitez pas communiquer ces informations, ou si vous vous opposez à leur utilisation, il se peut que vous ne puissiez pas accéder à l’intégralité de la Plateforme ou de nos services et que Doctolib soit dans l’incapacité de répondre à votre demande.
 
 2\. Durées de conservation
+--------------------------
 
+Toutes les Données à caractère personnel collectées sont traitées et conservées pour une durée limitée en fonction de la finalité du Traitement et de la législation applicable aux services que nous proposons. Vous pouvez retrouver le détail des durées de conservation des Données à caractère personnel pour lesquelles nous agissons en tant que Responsable de traitement à la Section 4.
 
+Dans le cadre des Traitements effectués en qualité de Sous-traitant (présentés à la Section 5), nous agissons uniquement sur instruction des Acteurs de santé, qui agissent quant à eux comme Responsables de traitement. Dans ce cadre, nous ne déterminons pas la durée de conservation des Données à caractère personnel. Néanmoins, en notre qualité de prestataire de service et pour les besoins de la conformité et sécurité de nos services, nous pouvons mettre en place des durées de conservation par défaut. Vous trouverez plus de détails à ce sujet à la Section 5. En cas de question à ce propos, nous vous recommandons de vous adresser directement à votre Acteur de santé. A l’expiration des durées de conservation, vos Données à caractère personnel sont supprimées de façon définitive ou anonymisées. Dans certains cas, certaines données peuvent être archivées de manière intermédiaire lorsqu’elles présentent encore un intérêt administratif ou répondent à une obligation légale. Elles ne peuvent être consultées que de manière ponctuelle et par des personnes habilitées pendant la durée nécessaire à ces obligations particulières.
 
-Toutes les Données à caractère personnel collectées sont traitées et conservées pour une duréelimitée en fonction de la finalité du Traitement et de la législation applicable aux Services. Toutesles durées de conservation des Données à caractère personnel pour lesquelles Doctolib agit entant que Responsable de traitement sont détaillées à la Section 5 de la présente Politique.
+04QUE FAIT DOCTOLIB DE VOS DONNÉES À CARACTÈRE PERSONNEL ?
+----------------------------------------------------------
 
+Vous trouverez dans cette section les Traitements pour lesquels nous agissons en tant que Responsable de traitement, c’est-à-dire les Traitements pour lesquels nous décidons des raisons et de la façon dont vos Données à caractère personnel sont utilisées.
 
+### Gestion de votre Compte Utilisateur
 
-Dans le cadre des Traitements effectués en qualité de Sous-traitant (présentés à la Section 6),Doctolib agit uniquement sur instruction des Acteurs de santé, qui agissent quant à eux commeResponsables de traitement, et ne détermine pas elle-même la durée de conservation desDonnées à caractère personnel. Doctolib peut néanmoins, en sa qualité de prestataire de serviceet pour les besoins de la conformité et sécurité de ses Services, mettre en place des durées deconservation par défaut.
+Nous utilisons vos données pour créer, gérer et supprimer votre Compte Utilisateur. Nous vérifions également si plusieurs Comptes correspondent à une même personne afin d’éviter les doublons et de garantir le bon fonctionnement de nos services.
 
-Pour toute question ou précision sur la durée de conservation des Données à caractère personnelpour lesquelles Doctolib n’est que Sous-traitant, nous vous recommandons de vous adresserdirectement à votre Acteur de santé, qui est le Responsable de traitement.
+Quelles Données à caractère personnel utilisons-nous ?
 
-A l’expiration des durées de conservation, vos Données à caractère personnel sont archivées,supprimées de façon définitive ou anonymisées.
+Données d’identification
 
+Coordonnées
 
+Données relatives au Compte, y compris la date du dernier rendez-vous pris
 
-Compte tenu des obligations légales d’archivage s’imposant aux Professionnels de santé, ceux-cisont susceptibles de conserver, sur leurs propres outils, vos Données à caractère personnel pourdes durées plus longues que celles indiquées ci-dessous afin d’assurer aux Patients un suivimédical et une prise en charge optimale.
+Données de recherche de rendez-vous
 
+Données techniques relatives à l’appareil et à la connexion
 
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-5\. QUE FAIT DOCTOLIB DE VOS DONNÉESPERSONNELLES?
+Nous traitons ces données pour les besoins de l’exécution du contrat qui nous lie ou, avant sa conclusion, pour mettre en œuvre les mesures précontractuelles que vous avez demandées.
 
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
+*   Nous conservons vos Données à caractère personnel tant que votre Compte Utilisateur est actif. Votre Compte Utilisateur est supprimé soit à votre demande, soit automatiquement en cas d’inactivité, c'est-à-dire trois ans à compter de la date de votre dernier rendez-vous réservé.
+*   Si vous avez créé une fiche pour un proche, celle-ci est supprimée avec votre Compte, sauf si ce proche est également rattaché à un autre Compte Utilisateur. Dans ce cas, sa fiche est conservée pour cet autre Compte Utilisateur.
 
-Dans cette section, Doctolib présente les traitements pour lesquels il agit comme Responsablede traitement, c’est-à-dire quand elle décide des raisons et de la façon dont vos Données àcaractère personnel sont utilisées.
+Après la suppression de votre Compte Utilisateur, nous conservons les documents et informations associés pendant sept (7) jours dans une base d’archivage, avant leur suppression définitive.
 
+### Fourniture d'informations sur votre Compte Utilisateur
 
+Nous vous transmettons les informations et conseils nécessaires à la gestion de votre Compte et à l’utilisation de nos services, notamment un message de bienvenue ainsi que des informations sur l’évolution des services et de nos Conditions d’utilisation.
 
-Pourquoi les Données à
+Quelles Données à caractère personnel utilisons-nous ?
 
-caractère personnel
+Données d’identification
 
-sont-elles utilisées ?
+Coordonnées
 
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
+Nous traitons ces données pour les besoins de l’exécution du contrat qui nous lie ou, avant sa conclusion, pour mettre en œuvre les mesures précontractuelles que vous avez demandées.
 
-Quelles sont les Données à
+Lorsque ces informations sont nécessaires à la conformité de nos services, nous nous reposons sur notre obligation légale.
 
-caractère personnel utilisées ?
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
+Jusqu'à la suppression de votre Compte Utilisateur.
 
+### Recherche d'Acteurs de santé sur la Plateforme
 
-Sur quelle base légale les
+Nous utilisons vos données pour vous permettre de rechercher un rendez-vous à partir de mots-clés et des critères que vous renseignez. Nous vous affichons ensuite les disponibilités ainsi que les informations utiles sur les Acteurs de santé, afin que vous puissiez choisir un créneau et prendre rendez-vous.
 
-Données à caractère
+Quelles Données à caractère personnel utilisons-nous ?
 
-personnel sont-elles
+Requêtes de recherche
 
-traitées ?
+Données de géolocalisation pour afficher des résultats basés sur la localisation
 
+Données techniques relatives à l’appareil, à la connexion et au navigateur, incluant l’adresse IP
 
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-Combien de temps les
+Nous traitons ces données pour les besoins de l’exécution du contrat qui nous lie ou, avant sa conclusion, pour mettre en œuvre les mesures précontractuelles que vous avez demandées.
 
-Données à caractère
+Les données de localisation sont collectées sur la base de votre consentement.
 
-personnel sont-elles
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-conservées ?
+*   Le temps de votre session de recherche.
+*   Les informations de recherche peuvent être conservées à d’autres fins, précisées dans les activités de traitements correspondants ci-dessous.
 
+### Fourniture d'un service de carte
 
+A votre demande, nous affichons un service de carte via Google Maps.
 
-Création et gestion de
+Quelles Données à caractère personnel utilisons-nous ?
 
-Compte Utilisateur :
+En cas d’activation du service "Google Maps" :
 
-\- Création, gestion et
+Données de géolocalisation lors de la recherche d’un Acteur de santé / adresse postale
 
-suppression du Compte
+Données techniques relatives à l’appareil et à la connexion, incluant l’adresse IP et le user agent
 
-Utilisateur ;
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
+Nous traitons ces données sur la base de votre consentement à l'activation du service Google Maps. Vous pouvez le retirer à tout moment depuis votre Compte Utilisateur.
 
+Lorsque vous utilisez Google Maps, Google traite vos données conformément à sa [Politique de confidentialité](https://business.safety.google/privacy/).
 
-\- Gestion des Comptes
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-Utilisateurs doublons.
+*   Nous conservons uniquement la preuve de votre consentement à l'affichage de la carte pendant 3 mois, ou jusqu'à son retrait.
+*   Aucune autre donnée n'est conservée.
 
+### Partage de vos prescriptions et de celles de vos proches
 
+Nous vous permettons de partager et de transmettre les prescriptions que vous recevez sur la Plateforme.
 
-Pour chaque Utilisateur ainsi
+Quelles Données à caractère personnel utilisons-nous ?
 
-que, le cas échéant, pour chaque
+Données d’identification
 
-Proche pour lequel un Utilisateur
+Prescriptions reçues sur la Plateforme et transmises à un autre Acteur de santé
 
-prend rendez-vous via son
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-Compte Utilisateur :
+Nous traitons ces données pour les besoins de l’exécution du contrat qui nous lie ou, avant sa conclusion, pour mettre en œuvre les mesures précontractuelles que vous avez demandées.
 
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
+*   Jusqu'à ce que vous supprimiez le document par vous,
+*   ou jusqu'à la suppression de votre Compte Utilisateur.
 
-\- Sexe, Nom (et nom de
+Lorsque vous partagez une prescription avec un Acteur de santé :
 
-naissance), Prénom, Date et
+\- S’il ne dispose pas d’un Compte Doctolib, le lien d’accès est valable 1 heure, ou 24 heures s’il active un compte gratuit ;
 
-Lieu de naissance
+\- S’il est abonné à Doctolib, il reçoit la prescription et la conserve pendant la durée qu’il détermine, en sa qualité de Responsable de traitement.
 
-\- Mot de passe (chiffré),
+### Fonctionnement du service de téléconsultation
 
-\- Adresse email,
+Nous utilisons vos données pour assurer le bon fonctionnement du service de téléconsultation et en suivre la qualité.
 
-\- Coordonnées postales,
+Quelles Données à caractère personnel utilisons-nous ?
 
-\- Numéro de téléphone,
+Données techniques relatives à l’appareil, à la connexion et à l’utilisation du service, notamment les logs relatifs à la connexion, à la durée de la téléconsultation, à son déroulement, ainsi qu’à la qualité de la vidéo et du son
 
-\- Données de compte : date et
+Retours des Utilisateurs
 
-heure de création et de
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-suppression du compte,
+Nous traitons ces données pour les besoins de l’exécution du contrat qui nous lie ou, avant sa conclusion, pour mettre en œuvre les mesures précontractuelles que vous avez demandées.
 
-\- Identifiant des appareils,
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-\- Données de recherche (motif
+90 jours à compter de leur collecte.
 
-de consultation, spécialité, ...)
+### Communications sur les services
 
-\- Date du dernier rendez-vous
+Nous pouvons vous envoyer ou vous afficher des communications concernant les dernières mises à jour de nos et nos offres par e-mail, dans l’application ou par notification push. Ces messages peuvent également apparaître dans les encarts de contenu de la Plateforme.
 
-pris
+Quelles Données à caractère personnel utilisons-nous ?
 
+Données d’identification
 
+Coordonnées
 
-Nécessaire à l’exécution
+Données relatives aux proches associés au Compte
 
-d’un Contrat auquel la
+Données relatives aux rendez-vous (hors données de santé)
 
-Personne concernée est
+Données relatives au Compte et à l’utilisation des services
 
-partie ou à l’exécution de
+Adresse IP tronquée
 
-mesures
+Données de navigation et d’intéractions (pour plus d’informations [Consulter la Politique en matière de cookies](https://doctolib.legal/Cookie_Policy_FR_B2C))
 
-précontractuelles prises
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-à la demande de celle-ci
+Nous traitons ces données sur la base de notre intérêt légitime à promouvoir nos produits et services auprès de vous.
 
-(acceptation des
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-Conditions d’Utilisation)
+Les données sont conservées pendant les durées applicables à la gestion de votre Compte Utilisateur.
 
+### Affichage de contenus publicitaires de santé et de prévention
 
+Nous affichons dans l’application des contenus publicitaires de santé ou de prévention financés par des partenaires tiers et adaptés à certaines données de votre compte ou de celui de vos proches, comme l’âge. Le caractère sponsorisé du contenu et l’identité du partenaire concerné sont clairement indiqués.
 
-3 ans à compter de la
+Aucune donnée de santé n’est utilisée à cette fin.
 
-date de réservation du
+Quelles Données à caractère personnel utilisons-nous ?
 
-dernier rendez-vous en
+Pour chaque Utilisateur et, le cas échéant, pour chaque proche :
 
-cas d’inactivité du
+Données d’identification
 
-Compte Utilisateur
+Coordonnées
 
+Données relatives aux proches associés au Compte
 
+Données relatives aux rendez-vous (hors données de santé)
 
-OU
+Données relatives au Compte et à l’utilisation des services
 
+Adresse IP tronquée
 
+Données de navigation et d’intéractions (pour plus d’informations [Consulter la Politique en matière de cookies](https://doctolib.legal/Cookie_Policy_FR_B2C))
 
-jusqu’à résiliation du
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-Compte Utilisateur
+Nous traitons ces données sur la base de notre intérêt légitime à vous proposer des contenus sponsorisés de santé et de prévention susceptibles de vous intéresser. Cette finalité contribue également au financement et au développement de nos services.
 
-incluant la demande de
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-suppression de la part de
+Les données sont conservées pendant les durées applicables à la gestion de votre Compte Utilisateur.
 
-l’Utilisateur.
+### Mesure de performance des publicités sur des sites tiers
 
+Nous mesurons l’audience de nos publicités diffusées sur des sites tiers et analysons l’efficacité de nos campagnes publicitaires
 
+Quelles Données à caractère personnel utilisons-nous ?
 
-Dans le cas de fiches
+Identifiant unique
 
-profils créés par
+Données de connexion et d’utilisation de la plateforme
 
-l’Utilisateur pour le
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-compte de Proches, la
+Nous traitons ces données sur la base de notre intérêt légitime à améliorer la performance de nos campagnes publicitaires, ou de votre consentement recueilli via la bannière ou la gestion des cookies sur la Plateforme.
 
-suppression d’un Compte
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-Utilisateur entraîne la
+L'identifiant est supprimé après son envoi au site tiers, sinon 13 mois à compter de la collecte.
 
-suppression de la fiche
+### Informations et recommandations de santé adaptées à votre profil
 
-Proche associée.
+Selon vos préférences, nous vous adressons des informations générales de santé et des contenus de prévention adaptés à certaines données de votre compte ou de celui de vos proches, comme l’âge. Ces contenus peuvent porter, par exemple, sur des recommandations de santé publique en matière de vaccination ou de dépistage, ou d’autres sujets de santé susceptibles de vous intéresser.
 
+Cette personnalisation n’utilise pas vos données de santé.
 
+Quelles Données à caractère personnel utilisons-nous ?
 
-A l’inverse, lorsqu’un
+Pour chaque Utilisateur et, le cas échéant, pour chaque proche :
 
-Proche est rattaché à
+Données d’identification
 
-plusieurs Comptes
+Coordonnées
 
-Utilisateurs, la
+Données relatives aux proches associés au Compte
 
-Pourquoi les Données à
+Données relatives aux rendez-vous (hors données de santé)
 
-caractère personnel
+Données relatives au Compte et à l’utilisation des services
 
-sont-elles utilisées ?
+Adresse IP tronquée
 
+Données de navigation et d’intéractions (pour plus d’informations  [Consulter la Politique en matière de cookies](https://doctolib.legal/Cookie_Policy_FR_B2C))
 
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-Quelles sont les Données à
+Nous traitons ces données sur la base de notre intérêt légitime à contribuer à la prévention en santé en vous informant des recommandations de santé publique adaptées à votre profil et à celui de vos proches.
 
-caractère personnel utilisées ?
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
+Les données sont conservées pendant les durées applicables à la gestion de votre Compte Utilisateur.
 
+### Détermination de l’éligibilité et adaptation des services disponibles
 
-Sur quelle base légale les
+Nous déterminons, pour vous et vos proches, les services Doctolib auxquels vous êtes éligible, notamment en fonction de l’âge de votre proche, puis les rendons disponibles sur la Plateforme lorsque vous accédez à votre Compte.
 
-Données à caractère
+Les services auxquels vous pouvez accéder peuvent évoluer lorsque les informations renseignées dans votre compte ou celui de vos proches sont mises à jour.
 
-personnel sont-elles
+Quelles Données à caractère personnel utilisons-nous ?
 
-traitées ?
+Pour chaque Utilisateur et, le cas échéant, pour chaque proche :
 
+Données d’identification, y compris âge
 
+Données relatives au Compte et à l’utilisation des services
 
-Combien de temps les
+Données techniques relatives à l’appareil et à la connexion
 
-Données à caractère
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-personnel sont-elles
+Nous traitons ces données sur la base de notre intérêt légitime à adapter la Plateforme au profil de l’Utilisateur afin de mettre à disposition les services et fonctionnalités pertinents.
 
-conservées ?
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
+Les données sont conservées pendant les durées applicables à la gestion de votre Compte Utilisateur.
 
+### Centralisation et organisation de l’historique de santé
 
-suppression d’un Compte
+Nous vous permettons de centraliser et d’organiser, notamment en consultant, modifiant, ou supprimant, dans votre historique de santé, les informations utiles au suivi de votre santé. Ces informations peuvent être renseignées par vous ou vos soignants, ou provenir des services que vous utilisez, notamment des données relatives à vos rendez-vous, de vos documents, de vos échanges avec l’Assistant IA ou de d’applications connectées.
 
-Utilisateur n'entraînera
+Quelles Données à caractère personnel utilisons-nous ?
 
-pas la suppression de la
+Pour chaque Utilisateur et le cas échéant, pour chaque proche concerné :
 
-fiche Proche des autres
+Données d’identification
 
-Comptes Utilisateurs
+Coordonnées
 
-auxquels il est rattaché.
+Données relatives au Compte
 
+Données relatives aux rendez-vous et aux interactions avec les Acteurs de santé, notamment l’historique des messages échangés
 
+Documents, y compris médicaux
 
-Recherche d’Acteurs de
+Antécédents médicaux (notamment les allergies, interventions chirurgicales, vaccins etc.)
 
-santé sur la Plateforme :
+Antécédents familiaux
 
+Mesures corporelles et mesures physiologiques
 
+Traitements y compris médicaux (notamment les traitements médicaux habituels etc.)
 
-Fourniture d’une
+Vaccins
 
-fonctionnalité de recherche
+Habitudes de vie
 
-de rendez-vous par
+Données, y compris données de santé, issues d’applications et de dispositifs connectés
 
-mots-clés, localisation,
+Les informations issues de l’usage des services Doctolib, y compris les données de santé, notamment de l’Assistant IA
 
-spécialité et services de
+Toute autre information ou donnée de santé enregistrée dans l’historique de santé
 
-soin ;
+Source de l’information, c’est-à-dire, l’Utilisateur ou le professionnel de santé, ainsi que les libellés associés
 
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
+Nous traitons ces données pour les besoins de l’exécution du contrat qui nous lie ou, avant sa conclusion, pour mettre en œuvre les mesures précontractuelles que vous avez demandées.
 
-Affichage des disponibilités
+Votre consentement est requis pour le traitement des données de santé.
 
-et des informations
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-relatives aux Acteurs de
+*   Les données sont conservées pendant les durées applicables à la gestion de votre Compte Utilisateur.
+*   Les données de santé sont conservées pendant 30 jours à compter du retrait du consentement.
 
-santé pour la prise de
+### Fourniture d’un accompagnement santé adapté à vos besoins et ceux de vos proches
 
-rendez-vous.
+Nous traitons vos données de santé afin de vous proposer un accompagnement personnalisé. Cet accompagnement peut notamment comprendre des réponses fournies par l’Assistant IA, des recommandations de santé, incluant par exemple des informations de prévention adaptées, des suggestions de rendez-vous, ainsi que des rappels relatifs à vos rendez-vous, vaccinations, dépistages, consultations ou traitements.
 
+Ces services peuvent également concerner les proches que vous gérez, selon les choix applicables à chacun d’eux.
 
+Quelles Données à caractère personnel utilisons-nous ?
 
-\- Requêtes de recherche
+Pour chaque Utilisateur et, le cas échéant, pour chaque proche concerné :
 
-(mots-clés, localisation,
+Données d’identification
 
-spécialité, services de soins,
+Données de l’historique de santé
 
-autres filtres sélectionnés par
+Données relatives aux rendez-vous et aux interactions avec les Acteurs de santé, notamment les rendez-vous à venir
 
-l’Utilisateur) ;
+Contenus personnalisés
 
-\- Adresse IP et données de
+Données d’usage et de navigation révélant une information relative à la santé
 
-géolocalisation pour afficher
+Échanges avec l’Assistant IA, y compris l’historique des conversations, les documents, les enregistrements vocaux et les vidéos ainsi que leurs informations techniques.
 
-des résultats de recherche
+Toute autre information, y compris relative à la santé, résultant de l’utilisation des services d’accompagnement en santé
 
-basés sur la localisation ;
+Informations relatives à l’utilisation de la messagerie patient, à l’exclusion du contenu des messages
 
-\- Informations sur l’appareil et
+Dépistages et évaluations de santé réalisés ou à réaliser
 
-données du navigateur.
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
+Nous traitons ces données pour les besoins de l’exécution du contrat qui nous lie ou, avant sa conclusion, pour mettre en œuvre les mesures précontractuelles que vous avez demandées.
 
+Votre consentement est requis pour le traitement des données de santé.
 
-Nécessaire à l’exécution
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-d’un contrat auquel la
+*   Les données sont conservées pendant les durées applicables à la gestion de votre Compte Utilisateur.
+*   Les données de santé sont conservées jusqu’au retrait du consentement.
+*   Pour les messages échangés avec l’Assistant IA : 2 ans à compter de leur collecte.
 
-Personne concernée est
+### Gestion de l’abonnement aux services payants (Doctolib+)
 
-partie, ou à l’exécution
+Nous utilisons vos données pour gérer votre abonnement aux services payants, notamment sa souscription, son renouvellement et sa résiliation. Nous traitons également les commandes, les paiements et les factures associés, répondons à vos demandes de service après-vente et gérons les périodes d’essai gratuit, y compris la vérification de votre éligibilité.
 
-de mesures
+Quelles Données à caractère personnel utilisons-nous ?
 
-précontractuelles prises
+Données d’identification
 
-à la demande de la
+Coordonnées
 
-Personne concernée
+Informations relatives à l’abonnement aux services payants
 
-(acceptation des
+Données de facturation et de paiement
 
-Conditions d’utilisation).
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
+Nous traitons ces données pour les besoins de l’exécution du contrat qui nous lie ou, avant sa conclusion, pour mettre en œuvre les mesures précontractuelles que vous avez demandées.
 
+Nous pouvons également nous reposer sur nos obligations légales, en particulier s’agissant de nos obligations comptables.
 
-Consentement au
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-traitement de l’adresse
+Jusqu’à la fin de l’abonnement aux services payants
 
-IP des données de
+### Recherches et études ; développement et amélioration des services ; production de statistiques ; anonymisation des données
 
-géolocalisation.
+Nous étudions la manière dont vous utilisez notre Site et notre Plateforme afin d’améliorer leur navigation et leur fonctionnement.
 
+Nous pouvons utiliser certaines données pour entraîner nos modèles d’intelligence artificielle, notamment pour la reconnaissance de texte et de la voix, afin de créer des solutions innovantes et d’améliorer nos produits.
 
+Nous produisons également des statistiques agrégées, qui peuvent être communiquées au public et à nos partenaires.
 
-Durée de la session de
+Par ailleurs, nous menons des recherches, études, et évaluations présentant un caractère d’intérêt public. Voir [notre portail de recherche](https://about.doctolib.fr/portail-de-recherche/?lid=m0rpo67qfccz).
 
-recherche. Les
+Quelles Données à caractère personnel utilisons-nous ?
 
-informations de
+**Aucune donnée directement identifiante n’est utilisée.**
 
-recherche peuvent être
+Pour l’Utilisateur et, le cas échéant, les proches de moins de 18 ans :
 
-conservées à d'autres
+Données renseignées dans le compte : date de naissance (mois/année), sexe, localité
 
-fins, comme indiqué dans
+Données relatives au compte et à l’utilisation des services
 
-les activités de
+Données techniques relatives à l’appareil et à la connexion
 
-traitement
+Réponses aux enquêtes volontaires
 
-correspondantes
+Données relatives aux demandes d’assistance (support)
 
-ci-dessous.
+Données de santé non directement identifiantes, incluant : données de l’historique de santé ; données résultant de l’utilisation des services d’accompagnement en santé ; données de santé collectées par l’Acteur de santé sur l’Utilisateur/le proche dans le cadre de son utilisation des services Doctolib (si l’Acteur de Santé l’a expressément autorisé) ; données issues des consultations : enregistrement vocal, transcriptions des enregistrements, suggestions de prise de notes (si l’Acteur de Santé l’a expressément autorisé) ; données issues d’applications et de dispositifs connectés ; échanges avec l’Assistant IA, y compris les documents, les enregistrements vocaux et les vidéos données de connexion et d’utilisation de la Plateforme.
 
-Pourquoi les Données à
+Ces données peuvent être utilisées pour établir des statistiques et peuvent être anonymisées.
 
-caractère personnel
+Les données traitées sont précisées pour chacun des projets sur [notre portail de recherche](https://about.doctolib.fr/portail-de-recherche/?lid=m0rpo67qfccz).
 
-sont-elles utilisées ?
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
+Lorsque les données traitées ne comprennent pas de données de santé, nous fondons le traitement sur notre intérêt légitime à améliorer nos services et à produire des statistiques sur les services.
 
+Lorsque les données traitées comprennent des données de santé, votre consentement est requis (sauf dans le cadre de recherches, études, et évaluations présentant un caractère d’intérêt public. Voir [notre portail de recherche](https://about.doctolib.fr/portail-de-recherche/?lid=m0rpo67qfccz)).
 
-Quelles sont les Données à
+Lorsque le traitement de données est réalisé dans le cadre d’une recherche dans le domaine de la santé, nous fondons :
 
-caractère personnel utilisées ?
+\- le traitement des Données à caractère personnel sur notre intérêt légitime à conduire des recherches scientifiques visant à améliorer les soins et les parcours de santé ;
 
+\- le traitement des données de santé sur le fondement applicable à la recherche scientifique, dans le respect des garanties prévues par la réglementation applicable.
 
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-Sur quelle base légale les
+Les données sont conservées pendant les durées suivantes :
 
-Données à caractère
+*   Données du compte, données de santé non directement identifiantes et échanges avec l’Assistant IA : jusqu’à 3 ans à compter du dernier événement pertinent, selon la donnée concernée, tel que la réservation d’un rendez-vous, la collecte de données de santé ou un échange avec l’Assistant IA. Ces données peuvent être supprimées plus tôt en cas de suppression du compte incluant une demande de suppression ;
+*   Données de connexion et d’utilisation de la Plateforme : 13 mois à compter de leur collecte ;
+*   Adresse IP : 1 an à compter de son enregistrement ;
+*   Réponses aux enquêtes volontaires : 3 mois à compter de leur réception ;
+*   Métadonnées et données techniques de connexion, ainsi que commentaires relatifs au service de téléconsultation : 90 jours à compter de leur collecte.
 
-personnel sont-elles
+Les données peuvent être utilisées sous une forme anonymisée afin d’établir des statistiques. Une fois anonymisées, elles peuvent être conservées à cette fin.
 
-traitées ?
+Les données de conservation applicables sont précisées pour chacun des projets sur [notre portail de recherche](https://about.doctolib.fr/portail-de-recherche/?lid=m0rpo67qfccz).
 
+### Support Utilisateur
 
+Nous traitons vos demandes liées à l’utilisation de nos services et réalisons les analyses techniques nécessaires pour diagnostiquer et résoudre les problèmes rencontrés.
 
-Combien de temps les
+Quelles Données à caractère personnel utilisons-nous ?
 
-Données à caractère
+Données d’identification
 
-personnel sont-elles
+Contenu des demandes
 
-conservées ?
+Document de vérification d’identité (lorsque nécessaire pour vérifier l’identité du demandeur)
 
+Données de santé : dans de rares cas, certaines données de santé que l’Utilisateur choisit de communiquer lors de sa demande (par exemple : informations relatives à un rendez-vous, nom de l’Acteur de santé, description du problème) peuvent être traitées par notre équipe support afin de résoudre le problème remonté, avec le consentement de l’Utilisateur.
 
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-Partage par les Utilisateurs
+Nous traitons ces données pour les besoins de l’exécution du contrat qui nous lie ou, avant sa conclusion, pour mettre en œuvre les mesures précontractuelles que vous avez demandées.
 
-de leurs Prescriptions et
+Votre consentement est requis lorsque le traitement de votre demande implique un accès temporaire à des données de santé ; son retrait n'empêche pas l'accès au support mais peut limiter le traitement de certaines demandes.
 
-celles de leurs Proches
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
+*   3 ans à compter de votre demande.
+*   Votre document d'identité est conservé le temps nécessaire à la vérification de votre identité.
+*   Vos données de santé ne sont conservées que le temps nécessaire au traitement de votre demande, sauf obligation légale de conservation plus longue.
 
+### Réclamations et demandes de droits
 
-\- Partage et transmission des
+Nous traitons vos demandes concernant vos droits sur vos Données à caractère personnel ainsi que vos réclamations, et en assurons le suivi.
 
-Prescriptions reçues par le
+Quelles Données à caractère personnel utilisons-nous ?
 
-Patient sur la Plateforme
+Données d’identification
 
-Doctolib
+Contenu des demandes
 
+Document de vérification d’identité (lorsque nécessaire pour vérifier l’identité du demandeur)
 
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-Pour chaque Utilisateur et leurs
+Nous nous reposons sur notre obligation légale.
 
-Proches:
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
+*   5 ans à compter de votre demande.
+*   Votre document d'identité est conservé le temps nécessaire à la vérification de votre identité.
 
+### Réalisation d'enquêtes volontaires
 
-\- Nom (et nom de naissance),
+Nous pouvons vous proposer de participer librement à des enquêtes sur nos services et leurs évolutions, de partager votre expérience du secteur de la santé et de votre prise en charge, ou d’évaluer votre satisfaction via des questionnaires envoyés par e-mail ou dans l’application. Nous pouvons aussi vous inviter à participer à des campagnes de prévention menées avec des partenaires externes, notamment sous forme d’enquêtes, de quiz sur des sujets de santé publique ou de tests de nouvelles fonctionnalités (bêta-tests).
 
-prénom ;
-
-\- Historique des rendez-vous ;
-
-\- Prescriptions reçues par un
-
-Utilisateur sur la Plateforme
-
-Doctolib en provenance d’un
-
-Acteur de santé, et transmis
-
-par ce même Utilisateur à un
-
-autre Acteur de santé qui ne
-
-dispose pas d’un compte
-
-Abonné Doctolib
-
-
-
-Nécessaire à l’exécution
-
-d’un contrat auquel la
-
-personne concernée est
-
-partie ou à l’exécution de
-
-mesures
-
-précontractuelles prises
-
-à la demande de celle-ci
-
-(acceptation des
-
-Conditions d’Utilisation)
-
-
-
-Jusqu’à suppression par
-
-l’Utilisateur du Document
-
-(ce qui rendra inopérant
-
-le lien d’accès à la
-
-Prescription partagée),
-
-ou résiliation de son
-
-Compte Utilisateur.
-
-
-
-Le lien d’accès à la
-
-Prescription partagée par
-
-le Patient à un Acteur de
-
-santé ne disposant pas
-
-de compte Doctolib n’est
-
-valable qu’une (1) heure à
-
-compter du partage par
-
-le Patient. Un Acteur de
-
-santé disposant d’un
-
-compte Doctolib aura
-
-accès à la Prescription
-
-pendant vingt-quatre (24)
-
-heures.
-
-
-
-Réalisation d’enquêtes
-
-volontaires
-
-
-
-\- Sur les Services de
-
-Doctolib, et leurs possibles
-
-évolutions,
-
-
-
-\- Recueil de témoignages des
-
-Utilisateurs sur le secteur
-
-de la santé et leur prise en
-
-charge,
-
-
-
-\- Analyse du taux de
-
-satisfaction des Utilisateurs
-
-quant aux Services Doctolib
-
-via l’envoi de questionnaires
-
-de satisfaction par email ou
-
-via notification dans
-
-l’Application
-
-
-
-\- Sur les campagnes de
-
-prévention de Doctolib en
-
-partenariat avec des
-
-
+Quelles Données à caractère personnel utilisons-nous ?
 
 En fonction des enquêtes :
 
+Données d’identification
 
+Coordonnées
 
-\- Sexe,
+Données professionnelles
 
-\- Nom,
+Situation familiale
 
-\- Prénom,
+Enregistrements audio ou vidéo
 
-\- Âge,
+Fréquence d’utilisation des services
 
-\- Coordonnées téléphoniques
+Réponses aux questionnaires (incluant des données de santé le cas échéant), satisfaction
 
-\- Région/ville de localisation,
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-\- Activité professionnelle,
+Nous traitons ces données sur la base de notre intérêt légitime à connaître et analyser votre avis sur nos services, ou avec votre consentement lorsque l'enquête porte sur des données de santé.
 
-\- Situation familiale,
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-\- Voix et image animée,
+3 mois à compter de la réception des réponses
 
-\- Fréquence d’utilisation des
+### Prévention et lutte contre la fraude informatique
 
-services Doctolib,
+Nous utilisons vos données pour prévenir et détecter les fraudes informatiques, comme l’envoi massif de messages indésirables (spamming) ou le piratage (hacking), et pour mener des enquêtes de cybersécurité.
 
-\- Réponses fournies par les
+Quelles Données à caractère personnel utilisons-nous ?
 
-Utilisateurs aux
+Données relatives au Compte et à l’utilisation des services, notamment les logs techniques
 
-questionnaires sur le secteur
+Données techniques relatives à l’appareil et à la connexion, notamment l’adresse IP
 
-de la santé ou sur leur
+Sur quelle base légale traitons-nous vos Données à caractère personnel ?
 
-parcours de soin (incluant
+Nous traitons ces données sur la base de notre intérêt légitime à assurer la sécurité de nos services et à prévenir les incidents de sécurité.
 
-des Données de santé), taux
+Combien de temps conservons-nous vos Données à caractère personnel ?
 
-de satisfaction vis-à-vis des
+*   Pour les logs : 1 an à compter du dernier rendez-vous pris.
+*   Pour l’adresse IP : 1 an à compter de sa collecte.
 
+05QUE FAIT DOCTOLIB DE VOS DONNÉES À CARACTÈRE PERSONNEL EN TANT QUE SOUS-TRAITANT POUR LE COMPTE DES ACTEURS DE SANTÉ ?
+------------------------------------------------------------------------------------------------------------------------
 
+Certains de nos services sont utilisés par votre Acteur de santé. Dans ce cas, c'est l’Acteur de santé qui décide pourquoi et comment vos données sont utilisées : nous intervenons uniquement en exécutant ses instructions. C'est pourquoi votre Acteur de santé reste votre interlocuteur si vous avez une question sur ces Traitements ou si vous souhaitez exercer vos droits à ce sujet.
 
-L’ intérêt légitime de
+Pour chacun des services, nous pouvons également utiliser vos données afin de corriger des problèmes techniques, réaliser des analyses statistiques et anonymiser les informations, dans le but d'améliorer nos services.
 
-Doctolib à connaître et
+### Fourniture d’un Service de gestion des rendez-vous et de l’agenda
 
-analyser l'avis des
+*   Assurer la gestion des agendas de l’Acteur de santé et la planification des rendez-vous, et permettre aux Patients et à leurs Proches de prendre rendez-vous en ligne sur la Plateforme Doctolib. Ce service comprend la gestion de l’identité des Patients, ainsi que l’envoi de communications d’information ou de prévention (y compris des documents) entre l’Acteur de santé et les Patients/Proches relatives au parcours de soins des Patients (telles que la confirmation / l’annulation / les rappels de rendez-vous) ou à l’activité de l’Acteur de santé, par SMS, e-mail, notification “push” ou directement via la Plateforme Doctolib ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
-utilisateurs sur les
+Quelles sont les données à caractère personnel utilisées ?
 
-services ou
+*   Identité et coordonnées : genre/civilité, nom, prénom, date de naissance, lieu de naissance, adresse postale (y compris le digicode - pour les visites), adresse e-mail, numéro de téléphone ;
+*   Situation professionnelle ;
+*   Données relatives aux rendez-vous : date/heure du rendez-vous, lieu du rendez-vous, spécialité de l’Acteur de santé, motif de consultation, statut du rendez-vous (à venir, passé, annulé, confirmé), champs renseignés (informations saisie par le Patient/Proche dans le cadre du rendez-vous) ;
+*   Documents ;
+*   Données d’identification INS.
 
-consentement si les
+### Fourniture d’un Service d’assistant téléphonique virtuel
 
-enquêtes impliquent la
+*   Enregistrer et retranscrire les appels pris en charge par l’assistant téléphonique virtuel ;
+*   Transformer les retranscriptions en messages dans le service de Messagerie Patients et créer les rendez-vous associés ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
-collecté de Données de
+Quelles sont les données à caractère personnel utilisées ?
 
-santé.
+*   Contenu des appels: enregistrements audio des appels et transcriptions des appels, y compris les informations que vous communiquez lors de l’appel (nom, date de naissance, motif de la demande, ordonnances et informations familiales, informations médicales, allergies, données biométriques et biologiques, ainsi que toute autre donnée à caractère personnel fournie) ;
+*   Numéro de téléphone.
 
+### Fourniture d’un Service de Téléconsultation
 
+*   Permettre la réalisation de téléconsultations, y compris le partage de documents associé et le suivi clinique ;
+*   Traiter les paiements et les démarches liées à la facturation et/ou au remboursement, et prévenir la fraude ;
+*   Vous informer (par e-mail/SMS) lorsque votre praticien propose des téléconsultations ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
-Les réponses des
+Quelles sont les données à caractère personnel utilisées ?
 
-participants sont
+*   Identité et données relatives au compte : civilité/genre, nom (nom de famille/prénom), adresse e-mail, numéro d’identification du Patient, date de création du Compte Utilisateur, code postal ;
+*   Données de paiement : numéro d’identification de la transaction, coordonnées bancaires, date/heure de la transaction, montant facturé, moyen de paiement ;
+*   Données de santé : documents médicaux, notes et captures d’écran (le cas échéant) établis par l’Acteur de santé, ainsi que le NIR.
 
-conservées jusqu’à 3
+### Fourniture d’un Service de Messagerie Patients
 
-mois à compter de leur
+*   Vous permettre, ainsi qu’à votre Acteur de santé, d’échanger des messages et des documents et de gérer vos demandes ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
-réception par Doctolib
+Quelles sont les données à caractère personnel utilisées ?
 
-Pourquoi les Données à
+*   Identité et coordonnées : civilité/genre, prénom, nom, date de naissance, adresse e-mail ;
+*   Données de santé : informations que vous ou votre Acteur de santé échangez dans les messages (y compris les documents téléchargés, ordonnances, analyses cliniques, comptes rendus, informations relatives aux médecins traitants, ainsi que toute “information complémentaire” renseignée par vous ou votre Acteur de santé).
 
-caractère personnel
+### Mise à disposition d’un logiciel de gestion de cabinet
 
-sont-elles utilisées ?
+*   Créer et gérer votre dossier médical et accompagner votre prise en charge ainsi que votre suivi ;
+*   Gérer les démarches administratives et de remboursement et, le cas échéant, le paiement des consultations ;
+*   Vérifier et gérer votre identité, et corriger les erreurs lorsqu’elles sont signalées ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
+Quelles sont les données à caractère personnel utilisées ?
 
+*   Identifiants nationaux : numéro de sécurité sociale (NIR), données d’identité INS ;
+*   Données de contexte : situation familiale, nombre d’enfants, profession, conditions de travail, informations relatives au mode de vie ;
+*   Données de santé : antécédents médicaux et thérapeutiques, diagnostics, traitements prescrits, actes réalisés, résultats d’analyses, ainsi que toute autre information de santé pertinente enregistrée dans le cadre de votre prise en charge ;
+*   Données de paiement : numéro d’identification du Patient, adresse e-mail, civilité/genre, code postal, date de création du Compte Utilisateur, coordonnées bancaires, date/heure de la transaction, montant facturé, moyen de paiement.
 
-Quelles sont les Données à
+### Fourniture d’un Service d’assistant de consultation
 
-caractère personnel utilisées ?
+*   Transcrire votre consultation et proposer des notes à votre Acteur de santé ;
+*   Mettre à jour votre dossier médical avec des informations structurées, après validation par votre Acteur de santé ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
+Quelles sont les données à caractère personnel utilisées ?
 
+*   Audio et transcription de la consultation : enregistrements audio de la consultation, informations contenues dans l’enregistrement, ainsi que la transcription ;
+*   Données du dossier médical : données issues de votre dossier médical, y compris les éléments structurés ajoutés à partir de suggestions validées.
 
-Sur quelle base légale les
+### Fourniture d’un Service de gestionnaire de tâches intelligent
 
-Données à caractère
+*   Aider votre Acteur de santé à coordonner votre suivi, vos rendez-vous et les tâches administratives associées ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
-personnel sont-elles
+Quelles sont les données à caractère personnel utilisées ?
 
-traitées ?
+*   Identité et coordonnées : civilité/genre, nom, prénom, date de naissance, lieu de naissance, adresse postale (y compris le digicode), adresse e-mail, numéro de téléphone ;
+*   Situation professionnel ;
+*   Qualité d’assuré ;
+*   Données relatives aux rendez-vous : date/heure/lieu du rendez-vous, spécialité de l’Acteur de santé, motif de consultation, statut du rendez-vous (à venir, passé, annulé, confirmé), informations renseignées par l’Acteur de santé ;
+*   Documents médicaux ;
+*   Données d’identification INS.
 
+### Mise à disposition du Lecteur Doctolib
 
+*   Permettre l’accès aux services de la CNAM et aux feuilles de soins électroniques sécurisées (FSE) ;
+*   Créer, gérer et signer des factures lors des visites à domicile ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
-Combien de temps les
+Quelles sont les données à caractère personnel utilisées ?
 
-Données à caractère
+*   Identité : civilité/genre, nom, prénom, date de naissance, lieu de naissance ;
+*   Numéro de sécurité sociale (NIR) ;
+*   Données relatives à l’assurance : régime d’assurance maladie et organisme de rattachement, droits à la Complémentaire santé solidaire (CSS), droits à l’exonération du ticket modérateur ;
+*   Données de santé : antécédents médicaux et thérapeutiques, traitements prescrits, ainsi que toute autre information de santé pertinente.
 
-personnel sont-elles
+### Fourniture d’un Service de messagerie
 
-conservées ?
+*   Faciliter une coordination des soins sécurisée entre Acteurs de santé ;
+*   Permettre le partage, entre Acteurs de santé, de messages, documents et médias relatifs aux Patients ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
+Quelles sont les données à caractère personnel utilisées ?
 
+*   Données d’identification et coordonnées ;
+*   Données de santé partagées dans les messages/médias : antécédents allergiques, médicaux et familiaux, données de consultation et de prescription, données biométriques et biologiques, imagerie médicale ;
+*   Contenus partagés et données d’appel : photos, vidéos, messages vocaux, documents et autres médias, ainsi que les flux audio/vidéo dans le cadre des appels.
 
-acteurs externes (enquêtes
+### Fourniture d’un Service de gestion des documents et formulaires
 
-sur la satisfaction de
+*   Créer, envoyer, recevoir, conserver et signer électroniquement des documents/formulaires ;
+*   Recueillir les informations nécessaires à la préparation de votre rendez-vous ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
-l’Utilisateur ou quiz
+Quelles sont les données à caractère personnel utilisées ?
 
-optionnels pour tester les
+*   Données d’identification et coordonnées ;
+*   Carte vitale et/ou numéro de sécurité sociale (NIR) ;
+*   Informations relatives à la complémentaire santé ;
+*   Habitudes de vie (ex : activité physiques et habitudes alimentaires) ;
+*   Données de santé figurant dans les documents/formulaires : antécédents allergiques, médicaux et familiaux, données de consultation et de prescription, données biométriques et biologiques, imagerie médicale.
 
-connaissances de
+### Fourniture d’un Service de transmission de prescriptions
 
-l’Utilisateur en matière de
+*   Transmettre de manière sécurisée vos ordonnances aux pharmaciens ;
+*   Suivre et partager le statut d’émission/délivrance des ordonnances ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
-sujets de santé publique
+Quelles sont les données à caractère personnel utilisées ?
 
-des campagnes)
+*   Données d’identification ;
+*   Données de santé : antécédents médicaux, familiaux et allergies, données de consultation, données de prescription et historique de d’émission/délivrance des ordonnances ;
+*   Carte Vitale et/ou Numéro de Sécurité Sociale (NIR) ;
+*   Informations relatives à la complémentaire santé.
 
+### Fourniture d’un Service de pré-admission
 
+*   Aider à préparer et gérer votre dossier de pré-admission ;
+*   Vous adresser des informations, mises à jour et rappels relatifs à votre pré-admission ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
-\- Demande de participation à
+Quelles sont les données à caractère personnel utilisées ?
 
-des campagne de test pour
+*   Données d’identification ;
+*   Données de santé : antécédents médicaux, familiaux et allergies, données de consultation et de prescription, données biométriques et biologiques ;
+*   Documents/formulaires que vous fournissez.
 
-les Utilisateurs (beta-test)
+### Fourniture d’un Service de dictée médicale
 
+*   Transcrire les dictées dans le logiciel de votre Acteur de santé ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
+Quelles sont les données à caractère personnel utilisées ?
 
-Services ou des campagnes
+*   Audio et transcription des dictées : enregistrements audio et leurs transcriptions ;
+*   Données du dossier médical : informations ajoutées à votre dossier médical à partir de dictées validées.
 
-de prévention, etc..
+### Fourniture d’un Service de réseau organisationnel privé (Doctolib Connect)
 
+*   Aider les équipes de soins à communiquer et à partager des informations en interne ;
+*   Gérer le réseau de l’organisation de santé ;
+*   Améliorer le service (correction des problèmes techniques, analyses statistiques et anonymisation).
 
+Quelles sont les données à caractère personnel utilisées ?
 
-Fourniture d’informations
+*   Données de santé : antécédents médicaux, allergiques et familiaux, données de consultation et de prescription, données biométriques et biologiques, imagerie médicale ;
+*   Médias partagés et données d’appel : photos, ainsi que les flux audio/vidéo dans le cadre des appels.
 
-aux Utilisateurs relatives à
+### Fourniture d’un Service de paiement en ligne
 
-la gestion de leur Compte
+Traitement des paiements en ligne, fourniture d’une assistance aux Utilisateurs et activités de prévention de la fraude.
 
-Utilisateur
+Quelles sont les données à caractère personnel utilisées ?
 
+*   Nom, prénom, nom de naissance ;
+*   Adresse e-mail ;
+*   Identifiant du compte Utilisateur ;
+*   Numéro d’identification de la transaction ;
+*   Code postal ;
+*   Données du compte : date et heure de création ;
+*   Adresse IP ;
+*   Coordonnées bancaires (pour le paiement en ligne) ;
+*   Date et heure de la transaction, montant facturé, moyen de paiement utilisé.
 
+### Fourniture du service de gestion du parcours de soins des Patients via les Services Doctolib, le cas échéant
 
-\- Fourniture d’informations et
+Suivi des Patients, orientation des Patients vers d’autres Professionnels de santé, garantie de la bonne prise en charge des Patients
 
-conseils relatifs à l'utilisation
+Quelles sont les données à caractère personnel utilisées ?
 
-des Services Doctolib
+*   Nom, prénom, sexe ;
+*   Date de naissance ;
+*   Lieu de naissance ;
+*   Historique des rendez-vous ;
+*   Informations relatives aux rendez-vous ;
+*   Notes concernant le rendez-vous ;
+*   Médecin traitant et médecin adresseur (prescripteur).
 
-(message de bienvenue,
+### Réclamations et demandes de droits des Patients
 
-évolutions, etc.)
+Gestion par les Acteurs de santé des demandes de droit des Patients concernant les Données à caractère personnel pour lesquelles les Acteurs de santé agissent en tant que Responsable de traitement
 
+Quelles sont les données à caractère personnel utilisées ?
 
+*   Sexe, Nom, Prénom ;
+*   Adresse email ;
+*   Contenu de la demande ;
+*   Pièce d’identité (lorsque nécessaire).
 
-\- Fourniture d’informations
+### Envoi d’informations et de recommandations aux Patients et leurs Proches
 
-sur les évolutions
+Envoi de communications et d’informations par email au nom et au choix de l’Acteur de santé (par exemple, email de bienvenue, absences, campagnes de vaccination, nouveaux traitements, etc.) et gestion des demandes de désinscription à la réception de ces communications.
 
-contractuelles des Services
+Quelles sont les données à caractère personnel utilisées ?
 
+*   Sexe, nom, Prénom, Adresse email, Numéro de téléphone.
 
+### Gestion de l’agenda et de la prise en charge des Patients en cas de crise sanitaire
 
-\- Sexe, nom (et nom de
+Mise en place d’une organisation adaptée du cabinet ou de l’établissement de santé en cas de crise sanitaire
 
-naissance), Prénom,
+Quelles sont les données à caractère personnel utilisées ?
 
-\- Adresse email,
+*   Sexe, nom, Prénom, Informations relatives au rendez-vous ;
+*   Question sur les symptômes ou l’état de santé du Patient préalablement à la prise de rendez-vous.
 
-\- Numéro de téléphone,
+06À QUI DOCTOLIB TRANSMET-ELLE VOS DONNÉES À CARACTÈRE PERSONNEL ?
+------------------------------------------------------------------
 
-\- Pays/Ville
+Usage interne
 
+Vos Données à caractère personnel sont traitées par les employés de Doctolib, dans la limite de leurs attributions respectives et ce exclusivement afin de réaliser les finalités décrites dans cette Politique. Nos employés amenés à traiter vos données sont liés par une obligation stricte de confidentialité.
 
+Destinataires et sous-traitants
 
-Nécessaire à l’exécution
+**Hébergement :** Nous avons recours à des hébergeurs certifiés Hébergeurs de Données de santé (“HDS”) : (i) Amazon Web Services (AWS) et (ii) Thales Cloud Sécurisé (S3NS), dont les services reposent sur l'infrastructure Google Cloud Platform (GCP).
 
-d’un contrat auquel la
+Ces Hébergeurs bénéficient de la certification HDS de l’Agence du Numérique en Santé. Afin de garantir la sécurité de nos services, nous avons décidé d’y déposer toutes les Données à caractère personnel, sans distinction de leur qualification ou non de Données de santé. Doctolib est également certifié HDS “hébergeur infogéreur” depuis le 14 octobre 2021. Cette certification impose des mesures de sécurité avancées pour la protection des Données de santé hébergées, assurant ainsi leur confidentialité.
 
-Personne concernée est
+**Sous-traitants :** Nous avons recours aux services fournis par plusieurs prestataires spécialisés. Pour en savoir plus, consulter [notre page dédiée](https://doctolib.legal/STU_B2C_FR).
 
-partie ou à l’exécution de
+Responsables de traitement indépendants
 
-mesures
+*   Lorsque vous activez les Services “Google Maps” vos données sont traitées par Google France SARL et Google LLC (US) en leur qualité de Responsables de traitement indépendants. Pour plus d’informations sur la façon dont Google traite vos données, veuillez consulter la [Politique de confidentialité de Google.](https://business.safety.google/privacy/)
+*   Dans le cadre de l’achat de Services Doctolib+ (tels que définis dans les Conditions Générales) et en cas de demandes de remboursement liées aux achats intégrés effectués via
+    *   l’Apple Store, [certaines données](https://developer.apple.com/documentation/appstoreserverapi/consumptionrequest) peuvent être partagées avec Apple Distribution International Ltd. (Irlande) dans le seul but de permettre à Apple de gérer l’abonnement (y compris la facturation et le paiement) et d’évaluer les demandes de remboursement, conformément à la [Politique de confidentialité d’Apple](https://www.apple.com/legal/privacy/) ;
+    *   Google Play Store, les données peuvent être transmises à Google LLC (États-Unis) dans le seul but de permettre à Google de gérer l'abonnement (y compris la facturation et le paiement) et d’évaluer les demandes de remboursement, conformément à la [Politique de confidentialité de Google](https://business.safety.google/privacy/).
 
-précontractuelles prises
+**L’ENSEMBLE DES DONNÉES DE SANTÉ SONT HÉBERGÉES AU SEIN DE L’UNION EUROPÉENNE.**
 
-à la demande de celle-ci.
+**Transfert transfrontalier :** Afin de fournir nos services, nous pouvons avoir recours à des prestataires se situant hors de l’Union européenne. Si le transfert a lieu vers un pays tiers dans lequel la législation n'a pas été reconnue comme offrant un niveau de protection adéquat des Données à caractère personnel, nous veillons à ce que les mesures nécessaires soient mises en place conformément à la Loi Informatique et Libertés et aux articles 46, paragraphes 2 et 3 du ainsi qu’à l’article 49 paragraphe 1 du RGPD. Lorsque c’est nécessaire, nous intégrons dans nos contrats conclus avec nos prestataires des clauses contractuelles types de l’Union européenne ou des clauses ad hoc équivalentes.
 
+Vous trouverez en cliquant sur [ce lien](https://doctolib.legal/garanties-HDS-FR), la représentation des garanties (cartographie des transferts), conformément aux exigences de la certification Hébergeur de Données de Santé (HDS).
 
+Autres destinataires
 
-Si les informations
+*   Afin de satisfaire nos obligations légales, nous pouvons transmettre des Données à caractère personnel à des autorités publiques ou judiciaires.
+*   Dans le cadre de l'Assistant IA (tel que défini dans les Conditions Générales), et en cas de danger grave vous concernant ou concernant votre enfant, nous pouvons, à titre exceptionnel, communiquer les informations strictement nécessaires pour vous protéger vous et votre enfant à des tiers compétents, tels que des services d'urgence ou des professionnels de santé habilités, afin de sauvegarder vos intérêts vitaux ou ceux de votre enfant.
 
-fournies sont
-
-nécessaires pour assurer
-
-la conformité des
-
-services : obligation
-
-légale.
-
-
-
-Jusqu’à suppression par
-
-l’Utilisateur de son
-
-compte Doctolib
-
-
-
-Recherches et études ;
-
-développement et
-
-amélioration des services ;
-
-production de statistiques ;
-
-anonymisation des données
-
-
-
-\- Permettre ou améliorer la
-
-navigation sur le Site et
-
-l’utilisation des Plateformes
-
-Doctolib
-
-
-
-\- Communication de
-
-statistiques agrégées au
-
-public et aux partenaires
-
-
-
-\- Données de Compte, telles
-
-que : sexe, date de naissance
-
-(mois/année) de l’Utilisateur
-
-ou du Proche, Pays/ville de
-
-localisation de l'Utilisateur ou
-
-du Proche,
-
-\- Données de connexion et
-
-d’utilisation de la Plateforme,
-
-telles que : date et heure de
-
-connexion, date du dernier
-
-rendez-vous pris, données
-
-relatives aux Documents,
-
-métadonnées/données
-
-techniques de connexion, y
-
-compris des informations
-
-relatives à la Téléconsultation
-
-
-
-Intérêt légitime de
-
-Doctolib SAS agissant en
-
-qualité de Responsable
-
-de traitement d’
-
-améliorer les Services et
-
-produire des statistiques
-
-sur les Services
-
-(lorsqu’aucune Donnée
-
-de santé n’est utilisée)
-
-
-
-Consentement explicite
-
-donné par l'utilisateur
-
-lorsqu'il s'agit de
-
-données de santé, sauf
-
-si le traitement est fondé
-
-
-
-Au plut tôt entre :
-
-
-
-3 ans à compter de la
-
-date de réservation du
-
-dernier rendez-vous en
-
-cas d’inactivité du
-
-Compte Utilisateur
-
-
-
-ou
-
-
-
-jusqu’à la résiliation du
-
-Compte Utilisateur
-
-incluant la demande de
-
-suppression de la part de
-
-l’Utilisateur
-
-
-
-ou
-
-Pourquoi les Données à
-
-caractère personnel
-
-sont-elles utilisées ?
-
-
-
-Quelles sont les Données à
-
-caractère personnel utilisées ?
-
-
-
-Sur quelle base légale les
-
-Données à caractère
-
-personnel sont-elles
-
-traitées ?
-
-
-
-Combien de temps les
-
-Données à caractère
-
-personnel sont-elles
-
-conservées ?
-
-
-
-\- Entraînement des modèles
-
-d’IA (par exemple,
-
-reconnaissance de texte et
-
-vocale) afin de créer des
-
-solutions innovantes et
-
-d’améliorer nos produits
-
-
-
-(durée, déroulement de la
-
-Téléconsultation, qualité de la
-
-vidéo et du son), la distance
-
-résultant de la page de
-
-recherche, les requêtes de
-
-recherche, etc.
-
-\- Matériel informatique utilisé
-
-pour la navigation,
-
-\- Adresse IP,
-
-\- Identifiant du matériel
-
-informatique,
-
-\- Réponses aux enquêtes
-
-volontaires,
-
-\- Retours des Utilisateurs et
-
-données d’assistance
-
-(support),
-
-\- Données de santé
-
-pseudonymisées incluant :
-
-données des services
-
-personnalisés, historique de
-
-rendez-vous, profil médical,
-
-Documents, Notes médicales,
-
-informations médicales
-
-remplies par l’Utilisateur sur
-
-la Plateforme, Données de
-
-santé collectées par le
-
-Professionnel de santé sur
-
-l’Utilisateur dans le cadre de
-
-leur utilisation des Services
-
-Doctolib, données de
-
-connexion et d’utilisation de
-
-la Plateforme,
-
-\- Enregistrement vocal,
-
-transcriptions des
-
-enregistrements, suggestions
-
-liées à la prise de notes,
-
-messages échangés avec les
-
-Assistant Santé, si
-
-l’Utilisateur utilise les
-
-Services Companion de
-
-Santé.
-
-
-
-sur l’intérêt public
-
-(recherche et études)
-
-13 mois après la collecte
-
-des données de
-
-connexion et d’utilisation
-
-de la Plateforme
-
-
-
-ou
-
-
-
-1 an à compter du jour de
-
-l’enregistrement de
-
-l’adresse IP
-
-
-
-ou
-
-
-
-3 mois à compter de la
-
-réception des réponses
-
-par Doctolib dans les
-
-cadre d’enquêtes
-
-volontaires
-
-
-
-ou
-
-
-
-90 jours pour les
-
-métadonnées/données
-
-de connexion techniques
-
-et les commentaires des
-
-Utilisateurs sur le Service
-
-de Téléconsultation
-
-
-
-ou
-
-
-
-3 ans à compter de la
-
-collecte des Donnée de
-
-santé de l’Utilisateur
-
-
-
-ou
-
-
-
-3 ans à compter de la
-
-collecte des messages
-
-échangés avec
-
-l’Assistant Santé.
-
-Pourquoi les Données à
-
-caractère personnel
-
-sont-elles utilisées ?
-
-
-
-Quelles sont les Données à
-
-caractère personnel utilisées ?
-
-
-
-Sur quelle base légale les
-
-Données à caractère
-
-personnel sont-elles
-
-traitées ?
-
-
-
-Combien de temps les
-
-Données à caractère
-
-personnel sont-elles
-
-conservées ?
-
-
-
-Ces données peuvent être
-
-utilisées pour établir des
-
-statistiques et peuvent être
-
-anonymisées.
-
-
-
-Fourniture d’un service de
-
-Carte
-
-
-
-\- Affichage du service de
-
-carte (Google Maps) à la
-
-demande de l'Utilisateur
-
-
-
-En cas d’activation du service
-
-"Google Maps" :
-
-
-
-\- Adresse IP du Patient,
-
-
-
-\- Coordonnées GPS (seulement
-
-lors de la recherche d’un Acteur
-
-de santé)/adresse postale,
-
-
-
-\- Identifiant spécifique du
-
-navigateur ("User Agent").
-
-
-
-Consentement : pour
-
-l’activation du service
-
-“Google” Maps. Vous
-
-pouvez retirer votre
-
-consentement à tout
-
-moment à partir de votre
-
-Compte Utilisateur.
-
-
-
-Lorsque vous utilisez les
-
-services Google Maps,
-
-Google traite vos
-
-données (adresse IP,
-
-coordonnées GPS, etc.)
-
-conformément à sa
-
-Politique de
-
-confidentialité.
-
-
-
-Doctolib conserve la
-
-preuve du consentement
-
-de l’Utilisateur à
-
-l’affichage de la carte
-
-pour une durée de 3 mois
-
-ou jusqu’à son retrait
-
-
-
-En dehors de ces
-
-données, Doctolib ne
-
-conserve aucune des
-
-données traitées.
-
-
-
-Pour plus d’informations
-
-sur les durées de
-
-conservation, veuillez
-
-vous référer à la Politique
-
-de confidentialité de
-
-Google.
-
-
-
-Fonctionnement du Service
-
-de Téléconsultation
-
-
-
-\- Suivi de la qualité du
-
-Service de Téléconsultation
-
-
-
-\- Métadonnées/données
-
-techniques de connexion,
-
-incluant les informations
-
-relatives à la durée de la
-
-Téléconsultation, à la tenue
-
-de la Téléconsultation, au
-
-déroulement de la
-
-Téléconsultation, à la qualité
-
-de la vidéo et du son, dans un
-
-but d’amélioration du Service
-
-de Téléconsultation;
-
-\- Retours des Utilisateurs sur le
-
-Service de Téléconsultation
-
-
-
-Nécessaire à l'exécution
-
-d’un contrat auquel la
-
-personne concernée est
-
-partie ou à l’exécution de
-
-mesures
-
-précontractuelles prises
-
-à la demande de celle-ci
-
-(acceptation des
-
-Conditions d’Utilisation)
-
-
-
-Les
-
-métadonnées/données
-
-techniques de connexion
-
-sont automatiquement
-
-supprimées après 90
-
-jours
-
-
-
-Les retours des
-
-Utilisateurs sur le Service
-
-de Téléconsultation sont
-
-automatiquement
-
-supprimés après 90
-
-jours.
-
-Pourquoi les Données à
-
-caractère personnel
-
-sont-elles utilisées ?
-
-
-
-Quelles sont les Données à
-
-caractère personnel utilisées ?
-
-
-
-Sur quelle base légale les
-
-Données à caractère
-
-personnel sont-elles
-
-traitées ?
-
-
-
-Combien de temps les
-
-Données à caractère
-
-personnel sont-elles
-
-conservées ?
-
-
-
-Prévention et lutte contre la
-
-fraude informatique ;
-
-enquêtes de cybersécurité
-
-
-
-\- Prévention et lutte contre la
-
-fraude informatique
-
-(spamming, hacking)
-
-
-
-\- Logs d'utilisation et de
-
-connexion, relatifs aux
-
-actions des Utilisateurs sur la
-
-Plateforme Doctolib ainsi que
-
-les logs techniques, qui
-
-enregistrent l'activité des
-
-composants logiciels et
-
-matériels utilisés par Doctolib
-
-Matériel informatique utilisé
-
-pour la navigation,
-
-\- Adresse IP.
-
-
-
-Intérêt légitime de
-
-Doctolib d’assurer la
-
-sécurité des services
-
-Doctolib et prévenir les
-
-incidents de sécurité.
-
-
-
-Pour les logs : 1 an à
-
-compter du dernier
-
-rendez-vous pris.
-
-
-
-Pour l’adresse IP : 1 an à
-
-compter de son
-
-enregistrement.
-
-
-
-Support Utilisateur
-
-
-
-\- Traitement des demandes
-
-Utilisateurs strictement
-
-liées à l’utilisation des
-
-Services ;
-
-
-
-\- Débogage et gestion
-
-technique des analyses
-
-forensic
-
-
-
-\- Nom, Prénom,
-
-\- Adresse email,
-
-\- Numéro de téléphone,
-
-\- Contenu de la demande,
-
-\- Pièce d’identité (lorsque
-
-nécessaire pour vérifier
-
-l’identité du demandeur)
-
-\- Données de santé : dans de
-
-rares cas, certaines données
-
-de santé que l’Utilisateur
-
-choisit de communiquer lors
-
-de sa demande (par exemple :
-
-informations relatives à un
-
-rendez-vous, nom de l’Acteur
-
-de santé, description du
-
-problème) peuvent être
-
-traitées par notre équipe
-
-support afin de résoudre le
-
-problème remonté, avec le
-
-consentement de l’Utilisateur.
-
-
-
-Nécessaire à l’exécution
-
-d’un contrat auquel la
-
-personne concernée est
-
-partie ou à l’exécution de
-
-mesures
-
-précontractuelles prises
-
-à la demande de celle-ci
-
-(acceptation des
-
-Conditions d’Utilisation).
-
-
-
-Consentement lorsque le
-
-traitement de la
-
-demande de support
-
-implique un accès
-
-temporaire à des
-
-données de santé,
-
-recueilli via les
-
-formulaires de contact
-
-concernés. Le retrait du
-
-consentement
-
-n’empêche pas l’accès
-
-au support, mais
-
-certaines demandes
-
-impliquant des données
-
-de santé pourraient ne
-
-pas pouvoir être traitées
-
-
-
-3 ans à compter de la
-
-demande.
-
-
-
-Pièce d'identité :
-
-conservée le temps
-
-nécessaire à la
-
-vérification d’identité.
-
-
-
-Données de santé :
-
-conservées uniquement
-
-pendant le temps
-
-nécessaire au traitement
-
-de la demande sauf
-
-obligation légale de
-
-conservation.
-
-Pourquoi les Données à
-
-caractère personnel
-
-sont-elles utilisées ?
-
-
-
-Quelles sont les Données à
-
-caractère personnel utilisées ?
-
-
-
-Sur quelle base légale les
-
-Données à caractère
-
-personnel sont-elles
-
-traitées ?
-
-
-
-Combien de temps les
-
-Données à caractère
-
-personnel sont-elles
-
-conservées ?
-
-
-
-Réclamations et demandes
-
-de droits
-
-
-
-- Traitement et gestion des
-
-demandes de droits
-
-informatique et libertés des
-
-Utilisateurs
-
-
-
-\- Traitement et gestion des
-
-réclamations des
-
-Utilisateurs
-
-
-
-\- Sexe, nom, Prénom,
-
-\- Adresse email,
-
-\- Numéro de téléphone,
-
-\- Contenu de la demande,
-
-\- Pièce d’identité (lorsque
-
-nécessaire).
-
-
-
-Obligation légale
-
-
-
-5 ans à compter de la
-
-demande.
-
-
-
-Pièce d'identité :
-
-conservée le temps
-
-nécessaire à la
-
-vérification d’identité.
-
-
-
-Prospection commerciale :
-
-
-
-\- Envoi de messages
-
-personnalisés concernant les
-
-Services de Doctolib par
-
-email ou par notification
-
-in-app (dans l’Application) ou
-
-par notification push
-
-
-
-\- Affichage de messages
-
-personnalisés concernant les
-
-Services de Doctolib dans les
-
-Encarts de contenu affichés
-
-sur la Plateforme
-
-
-
-Selon le canal de
-
-communication :
-
-
-
-\- Nom, prénom, sexe,
-
-\- Âge (date de naissance),
-
-\- Code postal, pays,
-
-\- Langue,
-
-\- Adresse IP tronquée,
-
-\- Date de création/modification
-
-du compte,
-
-\- Adresse email,
-
-\- Âge (date de naissance) des
-
-Proches,
-
-\- Sexe des Proches,
-
-\- Date d’ajout/de modification
-
-de Proches et nombre de
-
-Proches dans le compte,
-
-\- Recherches de rendez-vous,
-
-\- Rendez-vous chez le médecin
-
-généraliste et/ou le pédiatre
-
-(oui/non, dernière date),
-
-\- Statut du rendez-vous
-
-(annulé),
-
-\- Code postal du rendez-vous,
-
-\- Données de navigation et
-
-d'utilisation de la Plateforme,
-
-\- Date de téléchargement de
-
-l’Application.
-
-
-
-Pour les Utilisateurs
-
-ayant activé les Services
-
-personnalisés :
-
-
-
-\- Intérêt légitime de
-
-Doctolib de promouvoir
-
-ses produits et services
-
-similaires : si la
-
-communication
-
-concerne les produits et
-
-services similaires aux
-
-Services personnalisés
-
-
-
-\- Consentement : si la
-
-communication
-
-concerne des produits et
-
-services non similaires
-
-aux Services
-
-Personnalisés.
-
-
-
-Pour les Utilisateurs
-
-n’ayant pas activé les
-
-Services Personnalisés :
-
-
-
-\- Consentement.
-
-
-
-Pour les Encarts de
-
-contenu : consentement
-
-(dans la bannière
-
-cookies ou dans
-
-
-
-Au plus tôt entre:
-
-
-
-3 ans à compter de la
-
-date de réservation du
-
-dernier rendez-vous,
-
-
-
-ou
-
-
-
-Le retrait par l’Utilisateur
-
-de son consentement (si
-
-applicable ou opposition)
-
-
-
-ou
-
-
-
-La suppression de son
-
-Compte Utilisateur par
-
-l’Utilisateur.
-
-
-
-Pour les Encarts de
-
-contenu :
-
-
-
-Le retrait par l’Utilisateur
-
-de son consentement
-
-(dans la bannière cookies
-
-ou dans “Gestion des
-
-cookies” dans la
-
-Plateforme).
-
-Pourquoi les Données à
-
-caractère personnel
-
-sont-elles utilisées ?
-
-
-
-Quelles sont les Données à
-
-caractère personnel utilisées ?
-
-
-
-Sur quelle base légale les
-
-Données à caractère
-
-personnel sont-elles
-
-traitées ?
-
-
-
-Combien de temps les
-
-Données à caractère
-
-personnel sont-elles
-
-conservées ?
-
-
-
-“Gestion des cookies”
-
-dans la Plateforme).
-
-
-
-Publicité sur des sites tiers
-
-
-
-\- Mesure d’audience et
-
-analyse de l’efficacité des
-
-campagnes publicitaires de
-
-Doctolib sur les sites tiers
-
-
-
-\- Identifiant unique
-
-\- Données de connexion et
-
-d’utilisation de la plateforme
-
-
-
-Intérêt légitime de
-
-Doctolib à améliorer la
-
-performance de ses
-
-campagnes publicitaires
-
-
-
-Consentement (dans le
-
-bandeau cookies ou
-
-dans “Gestion des
-
-cookies” sur la
-
-plateforme).
-
-
-
-Suppression de
-
-l’identifiant après son
-
-envoi au site-tiers.
-
-
-
-13 mois après la collecte
-
-des données de
-
-connexion et d’utilisation
-
-de la Plateforme.
-
-
-
-Fourniture de Services
-
-Personnalisés, décrits dans
-
-les Conditions Générales
-
-d'Utilisation :
-
-
-
-\- Visualisation et gestion du
-
-parcours de santé de
-
-l’Utilisateur et de ses Proches
-
-: rendez-vous réservés
-
-directement sur la Plateforme
-
-et/ou entrés par le
-
-Professionnel de santé via
-
-son agenda Doctolib, Liste
-
-des praticiens favoris, Profil
-
-médical de l’Utilisateur et de
-
-ses Proches (historique
-
-médical, chirurgical et
-
-vaccinal, etc.)
-
-
-
-\- Gestion des Documents,
-
-Prescriptions et informations
-
-relatives à la santé des
-
-Utilisateurs et ceux de leurs
-
-Proches, fournies par les
-
-Utilisateurs ou leur équipe
-
-médicale
-
-
-
-\- Fourniture de Services
-
-adaptés aux besoins de
-
-l’Utilisateur et de ses
-
-Proches, comme les
-
-documents d’explication,
-
-contenu personnalisé basé
-
-
-
-Pour chaque Utilisateur, et le cas
-
-échéant, pour chaque Proche (y
-
-compris, si nécessaire, la
-
-mention du lien de parenté):
-
-
-
-- Nom (et nom de
-
-naissance), Prénom,
-
-- Sexe (y compris le sexe
-
-biologique),
-
-- Age (date de naissance,
-
-date prévue de
-
-naissance, ville de
-
-naissance, pays de
-
-naissance),
-
-- Pays, ville et code postal,
-
-- Adresse email, numéro
-
-de téléphone,
-
-- Historique de
-
-rendez-vous y compris :
-
-motif de consultation,
-
-spécialité de l’Acteur de
-
-santé, date, lieu du
-
-rendez-vous, statut du
-
-rendez-vous (passé,
-
-annulé, confirmé), détails
-
-et documents associés
-
-au rendez-vous,
-
-
-
-Consentement
-
-
-
-Pour les informations
-
-relatives à l’historique de
-
-rendez-vous
-
-
-
-Le retrait du
-
-consentement ou la
-
-suppression de son
-
-Compte Utilisateur par
-
-l’Utilisateur. La durée de
-
-rétention de l’historique
-
-de rendez-vous peut
-
-varier d’un Acteur de
-
-santé à un autre. Les
-
-données sont conservées
-
-pour une durée définie,
-
-en accord avec Doctolib,
-
-par le Professionnel de
-
-santé dans son agenda
-
-Doctolib. Pour plus
-
-d’information, veuillez
-
-vous référer aux
-
-politiques spécifiques de
-
-l’Acteur de santé.
-
-
-
-3 ans à compter de la
-
-date de réservation du
-
-dernier rendez-vous en
-
-Pourquoi les Données à
-
-caractère personnel
-
-sont-elles utilisées ?
-
-
-
-Quelles sont les Données à
-
-caractère personnel utilisées ?
-
-
-
-Sur quelle base légale les
-
-Données à caractère
-
-personnel sont-elles
-
-traitées ?
-
-
-
-Combien de temps les
-
-Données à caractère
-
-personnel sont-elles
-
-conservées ?
-
-
-
-sur les informations
-
-médicales, recommandations
-
-de santé incluant des
-
-suggestions de rendez-vous
-
-et de vaccination, rappels
-
-d’actions post-consultation,
-
-rappels de prise de
-
-médicaments, rappels de
-
-prise de rendez-vous
-
-personnalisés (ex : affichage
-
-de profils de praticiens
-
-personnalisé en fonction de
-
-l’historique de l’Utilisateur
-
-avec ces praticiens pour
-
-faciliter la prise de
-
-rendez-vous)
-
-
-
-\- Création, stockage et
-
-affichage de Notes Médicales
-
-créés par l’Utilisateur
-
-
-
-- Historiques des
-
-praticiens : nom et
-
-prénom de l’Acteur de
-
-santé, spécialité, profil,
-
-fréquence de
-
-rendez-vous de
-
-l’Utilisateur, liste des
-
-praticiens favoris ajoutés
-
-par l’Utilisateur,
-
-- Profil médical :
-
-Documents et
-
-informations médicales
-
-(ex : maladies,
-
-traitements, antécédents
-
-familiaux, mode de vie,
-
-allergies, vaccins,
-
-chirurgies passées),
-
-- Suivi de l’enfant, si
-
-l'Utilisateur utilise les
-
-Services Companion de
-
-Santé,
-
-- Messages échangés
-
-avec les Assistants de
-
-Santé (y compris SMS,
-
-images, fichiers audio,
-
-vidéos, etc.), si
-
-l'utilisateur utilise les
-
-Services Companion de
-
-Santé,
-
-- Dépistages et
-
-évaluations de santé
-
-effectués et à effectuer,
-
-- Navigation et utilisation
-
-de l'application,
-
-- Date de téléchargement
-
-de l'application,
-
-- Données relatives aux
-
-requêtes de recherche
-
-de rendez-vous,
-
-- Date de
-
-création/modification du
-
-compte,
-
-
-
-cas d’inactivité du
-
-Compte Utilisateur
-
-
-
-ou
-
-
-
-La suppression par
-
-l’Utilisateur.
-
-
-
-Pour les Documents,
-
-Notes Médicales ou
-
-informations directement
-
-fournies par l’Utilisateur
-
-
-
-Jusqu’à suppression des
-
-Documents, Notes
-
-Médicales ou jusqu’à la
-
-fermeture du Compte
-
-Utilisateur
-
-
-
-ou
-
-
-
-3 ans à compter de la
-
-date de réservation du
-
-dernier rendez-vous en
-
-cas d’inactivité du
-
-Compte Utilisateur
-
-
-
-ou
-
-
-
-Jusqu’à retrait du
-
-consentement dans le
-
-Compte Utilisateur. Après
-
-la suppression ou la
-
-fermeture du Compte
-
-Utilisateur, Doctolib
-
-conserve les Documents
-
-et informations liées au
-
-Compte Utilisateur en
-
-base d’archive pour une
-
-période de sept (7) jours
-
-à compter de la demande
-
-de suppression ou la
-
-fermeture du Compte
-
-Utilisateur.
-
-Pourquoi les Données à
-
-caractère personnel
-
-sont-elles utilisées ?
-
-
-
-Quelles sont les Données à
-
-caractère personnel utilisées ?
-
-
-
-Sur quelle base légale les
-
-Données à caractère
-
-personnel sont-elles
-
-traitées ?
-
-
-
-Combien de temps les
-
-Données à caractère
-
-personnel sont-elles
-
-conservées ?
-
-
-
-- Contenu des Notes
-
-Médicales créées par
-
-l’Utilisateur.
-
-
-
-Après cette période, les
-
-Documents et
-
-informations sont
-
-définitivement
-
-supprimées.
-
-
-
-Pour les messages
-
-échangés avec
-
-l'Assistant Santé : 2 ans.
-
-
-
-Pour les communications
-
-personnalisées envoyées
-
-par Doctolib
-
-
-
-3 ans à compter de la
-
-date de réservation du
-
-dernier rendez-vous en
-
-cas d’inactivité du
-
-Compte Utilisateur
-
-
-
-ou
-
-
-
-Le retrait du
-
-consentement ou la
-
-suppression de son
-
-Compte Utilisateur par
-
-l’Utilisateur.
-
-
-
-Fourniture des Services
-
-Companion de Santé
-
-
-
-- Fourniture des
-
-Services Companion
-
-de Santé (y compris
-
-l’Assistant Santé)
-
-adaptés aux besoins
-
-de l’Utilisateur et de
-
-ses Proches, ainsi
-
-que gestion des
-
-informations
-
-relatives à la santé
-
-de l’Utilisateur et de
-
-ses Proches, dans le
-
-cadre des Services
-
-Companion de Santé
-
-
-
-- Données
-
-d’identifications et de
-
-contact de l’Utilisateur,
-
-- Information relatives à
-
-l’abonnement aux
-
-Services Companion de
-
-Santé, incluant
-
-notamment les
-
-informations relatives
-
-aux commandes
-
-(numéro de commande,
-
-abonnement mensuel ou
-
-
-
-Nécessaire à l'exécution
-
-d'un contrat auquel la
-
-personne concernée est
-
-partie ou à l'exécution de
-
-mesures
-
-précontractuelles prises
-
-à la demande de celle-ci
-
-(acceptation des
-
-Conditions générales
-
-d'abonnement (CGA)).
-
-
-
-Obligations légales de
-
-Doctolib concernant le
-
-traitement des données
-
-
-
-Lorsque l'Utilisateur
-
-utilise les Services
-
-Companion de Santé
-
-sans abonnement :
-
-jusqu'à la suppression du
-
-Compte Utilisateur par
-
-l'Utilisateur ou à l'issue
-
-d'une période de 3 ans
-
-d'inactivité du Compte
-
-Utilisateur.
-
-
-
-Jusqu'à la résiliation de
-
-l'abonnement et, après
-
-celui-ci, dans la mesure
-
-Pourquoi les Données à
-
-caractère personnel
-
-sont-elles utilisées ?
-
-
-
-Quelles sont les Données à
-
-caractère personnel utilisées ?
-
-
-
-Sur quelle base légale les
-
-Données à caractère
-
-personnel sont-elles
-
-traitées ?
-
-
-
-Combien de temps les
-
-Données à caractère
-
-personnel sont-elles
-
-conservées ?
-
-
-
-- Gestion des
-
-commandes, des
-
-paiements et de la
-
-facturation relative à
-
-la souscription ou au
-
-renouvellement de
-
-l’abonnement aux
-
-fonctionnalités
-
-payantes
-
-- Gestion du service
-
-après-vente en cas
-
-d’abonnement
-
-- Gestion des périodes
-
-d'essai gratuit et
-
-vérification
-
-correspondante de
-
-l'éligibilité
-
-- Gestion des
-
-demandes de
-
-résiliation
-
-d'abonnement aux
-
-fonctionnalités
-
-payantes
-
-- Signalement des
-
-situations de danger
-
-immédiat ou
-
-potentiel pour
-
-l'enfant et/ou ses
-
-parents, susceptibles
-
-d'être identifiées lors
-
-des échanges avec
-
-l'Assistant Santé
-
-
-
-annuel, etc.), notamment
-
-les informations
-
-relatives aux
-
-commandes (numéro de
-
-commande, abonnement
-
-mensuel ou annuel, etc.),
-
-le statut de
-
-l’abonnement les dates
-
-de début et de fin de la
-
-souscription à
-
-l’abonnement, lieu de la
-
-souscription à
-
-l’abonnement, pays, les
-
-informations de
-
-facturation et de
-
-paiement (montant payé,
-
-prix de l'abonnement,
-
-code promotionnel et
-
-remise, adresse de
-
-facturation, mode de
-
-paiement, etc.),
-
-- Métadonnées et
-
-données de connexion
-
-comprenant la date de la
-
-première et de la
-
-dernière connexion à
-
-l’Application, les
-
-informations relatives à
-
-l’appareil utilisé, langue
-
-utilisée sur l’Application,
-
-fichier de jetons
-
-d’achat/reçu,
-
-- Messages échangés
-
-avec les Assistants
-
-Santé,
-
-- Metadonnées et
-
-données techniques de
-
-connexion des
-
-Assistants Santé,
-
-- Informations relatives à
-
-la santé des Utilisateurs
-
-et de leurs Proches
-
-
-
-à caractère personnel
-
-liées à l’abonnement (y
-
-compris les obligations
-
-légales en matière
-
-comptable).
-
-
-
-Obligations légales de
-
-Doctolib concernant la
-
-protection des mineurs
-
-ou des majeurs en
-
-danger.
-
-
-
-Consentement au
-
-traitement des données
-
-de santé lors de
-
-l’utilisation de l’Assistant
-
-Santé.
-
-
-
-Consentement au
-
-traitement des données
-
-de santé lors de
-
-l’utilisation des Services
-
-Personnalisés inclus
-
-dans les Services
-
-Companion Santé (par
-
-exemple, les
-
-recommandations de
-
-santé).
-
-
-
-nécessaire aux fins
-
-suivantes :
-
-
-
-● Assistance à
-
-l'Utilisateur et
-
-lutte contre la
-
-fraude (3 ans),
-
-● Respect des
-
-obligations
-
-comptables et
-
-contractuelles
-
-(art. L 102 B, L
-
-132-22 du Code
-
-de commerce,
-
-L441-9 du Code
-
-de commerce)
-
-(10 ans),
-
-● Debug (1 an).
-
-
-
-Pour les messages
-
-échangés avec
-
-l’Assistant Santé : 2 ans.
-
-
-
-Pour le signalement de
-
-situations de danger
-
-immédiat ou potentiel
-
-pour l’enfant et/ou ses
-
-parents : jusqu’à la fin de
-
-l’enquête et des
-
-poursuites (le cas
-
-échéant).
-
-Pourquoi les Données à
-
-caractère personnel
-
-sont-elles utilisées ?
-
-
-
-Quelles sont les Données à
-
-caractère personnel utilisées ?
-
-
-
-Sur quelle base légale les
-
-Données à caractère
-
-personnel sont-elles
-
-traitées ?
-
-
-
-Combien de temps les
-
-Données à caractère
-
-personnel sont-elles
-
-conservées ?
-
-
-
-strictement nécessaires
-
-à la fourniture des
-
-Services Companion de
-
-Santé (y compris
-
-l'Assistant Santé),
-
-- Navigation et utilisation
-
-de l'Application.
-
-
-
-Vos Données à caractère personnel sont conservées, dans certains cas pour une période plus longueafin de permettre à Doctolib de se conformer à ses obligations légales ou pour la durée deprescription légale à des fins de litige.
-
-
-
-6\. QUE FAIT DOCTOILIB DE VOS DONNÉES À CARACTÈREPERSONNEL QUAND ELLE AGIT COMMESOUS-TRAITANT POUR LE COMPTE DES ACTEURS DESANTÉ?
-
-
-
-Dans cette section, Doctolib présente les principaux traitements pour lesquels l’Acteur de santédécide des raisons et de la façon dont vos Données à caractère personnel sont utilisées. Dans cecas, Doctolib agit comme Sous-traitant, pour le compte de l’Acteurs de santé.
-
-
-
-Pourquoi les Données personnelles sont-elles utilisées ? Quelles sont les Données personnelles utilisées ?
-
-
-
-Fourniture d’un Service de gestion des rendez-vous et de
-
-l’agenda
-
-
-
-● Assurer la gestion des agendas de l’Acteur de santé
-
-et la planification des rendez-vous, et permettre aux
-
-Patients et à leurs Proches de prendre rendez-vous en
-
-ligne sur la Plateforme Doctolib. Ce service comprend
-
-la gestion de l’identité des Patients, ainsi que l’envoi
-
-de communications d’information ou de prévention (y
-
-compris des documents) entre l’Acteur de santé et les
-
-Patients/Proches relatives au parcours de soins des
-
-Patients (telles que la confirmation / l’annulation / les
-
-
-
-- Identité et coordonnées : genre/civilité, nom,
-
-prénom, date de naissance, lieu de naissance,
-
-adresse postale (y compris le digicode - pour les
-
-visites), adresse e-mail, numéro de téléphone ;
-
-- Situation professionnelle ;
-
-- Données relatives aux rendez-vous : date/heure du
-
-rendez-vous, lieu du rendez-vous, spécialité de
-
-l’Acteur de santé, motif de consultation, statut du
-
-rendez-vous (à venir, passé, annulé, confirmé),
-
-champs renseignés (informations saisie par le
-
-Patient/Proche dans le cadre du rendez-vous) ;
-
-- Documents ;
-
-Pourquoi les Données personnelles sont-elles utilisées ? Quelles sont les Données personnelles utilisées ?
-
-
-
-rappels de rendez-vous) ou à l’activité de l’Acteur de
-
-santé, par SMS, e-mail, notification “push” ou
-
-directement via la Plateforme Doctolib ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Données d’identification INS.
-
-
-
-Fourniture d’un Service d’assistant téléphonique virtuel
-
-
-
-● Enregistrer et retranscrire les appels pris en charge
-
-par l’assistant téléphonique virtuel ;
-
-● Transformer les retranscriptions en messages dans le
-
-service de Messagerie Patients et créer les
-
-rendez-vous associés ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Contenu des appels: enregistrements audio des
-
-appels et transcriptions des appels, y compris les
-
-informations que vous communiquez lors de
-
-l’appel (nom, date de naissance, motif de la
-
-demande, ordonnances et informations familiales,
-
-informations médicales, allergies, données
-
-biométriques et biologiques, ainsi que toute autre
-
-donnée à caractère personnel fournie) ;
-
-- Numéro de téléphone.
-
-
-
-Fourniture d’un Service de Téléconsultation
-
-
-
-● Permettre la réalisation de téléconsultations, y
-
-compris le partage de documents associé et le suivi
-
-clinique ;
-
-● Traiter les paiements et les démarches liées à la
-
-facturation et/ou au remboursement, et prévenir la
-
-fraude ;
-
-● Vous informer (par e-mail/SMS) lorsque votre
-
-praticien propose des téléconsultations ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Identité et données relatives au compte :
-
-civilité/genre, nom (nom de famille/prénom),
-
-adresse e-mail, numéro d’identification du Patient,
-
-date de création du Compte Utilisateur, code
-
-postal ;
-
-- Données de paiement : numéro d’identification de
-
-la transaction, coordonnées bancaires, date/heure
-
-de la transaction, montant facturé, moyen de
-
-paiement ;
-
-- Données de santé : documents médicaux, notes et
-
-captures d’écran (le cas échéant) établis par
-
-l’Acteur de santé, ainsi que le NIR.
-
-
-
-Fourniture d’un Service de Messagerie Patients
-
-
-
-● Vous permettre, ainsi qu’à votre Acteur de santé,
-
-d’échanger des messages et des documents et de
-
-gérer vos demandes ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Identité et coordonnées : civilité/genre, prénom,
-
-nom, date de naissance, adresse e-mail ;
-
-- Données de santé : informations que vous ou votre
-
-Acteur de santé échangez dans les messages (y
-
-compris les documents téléchargés, ordonnances,
-
-analyses cliniques, comptes rendus, informations
-
-relatives aux médecins traitants, ainsi que toute
-
-“information complémentaire” renseignée par vous
-
-ou votre Acteur de santé).
-
-
-
-Mise à disposition d’un logiciel de gestion de cabinet
-
-
-
-● Créer et gérer votre dossier médical et accompagner
-
-votre prise en charge ainsi que votre suivi ;
-
-
-
-- Identifiants nationaux : numéro de sécurité sociale
-
-(NIR), données d’identité INS ;
-
-- Données de contexte : situation familiale, nombre
-
-d’enfants, profession, conditions de travail,
-
-informations relatives au mode de vie ;
-
-Pourquoi les Données personnelles sont-elles utilisées ? Quelles sont les Données personnelles utilisées ?
-
-
-
-● Gérer les démarches administratives et de
-
-remboursement et, le cas échéant, le paiement des
-
-consultations ;
-
-● Vérifier et gérer votre identité, et corriger les erreurs
-
-lorsqu’elles sont signalées ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Données de santé : antécédents médicaux et
-
-thérapeutiques, diagnostics, traitements prescrits,
-
-actes réalisés, résultats d’analyses, ainsi que toute
-
-autre information de santé pertinente enregistrée
-
-dans le cadre de votre prise en charge ;
-
-- Données de paiement : numéro d’identification du
-
-Patient, adresse e-mail, civilité/genre, code postal,
-
-date de création du Compte Utilisateur,
-
-coordonnées bancaires, date/heure de la
-
-transaction, montant facturé, moyen de paiement.
-
-
-
-Fourniture d’un Service d’assistant de consultation
-
-
-
-● Transcrire votre consultation et proposer des notes à
-
-votre Acteur de santé ;
-
-● Mettre à jour votre dossier médical avec des
-
-informations structurées, après validation par votre
-
-Acteur de santé ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Audio et transcription de la consultation :
-
-enregistrements audio de la consultation,
-
-informations contenues dans l’enregistrement,
-
-ainsi que la transcription ;
-
-- Données du dossier médical : données issues de
-
-votre dossier médical, y compris les éléments
-
-structurés ajoutés à partir de suggestions
-
-validées.
-
-
-
-Fourniture d’un Service de gestionnaire de tâches
-
-intelligent
-
-
-
-● Aider votre Acteur de santé à coordonner votre suivi,
-
-vos rendez-vous et les tâches administratives
-
-associées ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Identité et coordonnées : civilité/genre, nom,
-
-prénom, date de naissance, lieu de naissance,
-
-adresse postale (y compris le digicode), adresse
-
-e-mail, numéro de téléphone ;
-
-- Situation professionnel ;
-
-- Qualité d’assuré ;
-
-- Données relatives aux rendez-vous :
-
-date/heure/lieu du rendez-vous, spécialité de
-
-l’Acteur de santé, motif de consultation, statut du
-
-rendez-vous (à venir, passé, annulé, confirmé),
-
-informations renseignées par l’Acteur de santé ;
-
-- Documents médicaux ;
-
-- Données d’identification INS.
-
-
-
-Mise à disposition du Lecteur Doctolib
-
-
-
-● Permettre l’accès aux services de la CNAM et aux
-
-feuilles de soins électroniques sécurisées (FSE) ;
-
-● Créer, gérer et signer des factures lors des visites à
-
-domicile ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Identité : civilité/genre, nom, prénom, date de
-
-naissance, lieu de naissance ;
-
-- Numéro de sécurité sociale (NIR) ;
-
-- Données relatives à l’assurance : régime
-
-d’assurance maladie et organisme de
-
-rattachement, droits à la Complémentaire santé
-
-solidaire (CSS), droits à l’exonération du ticket
-
-modérateur ;
-
-Pourquoi les Données personnelles sont-elles utilisées ? Quelles sont les Données personnelles utilisées ?
-
-
-
-- Données de santé : antécédents médicaux et
-
-thérapeutiques, traitements prescrits, ainsi que
-
-toute autre information de santé pertinente.
-
-
-
-Fourniture d’un Service de messagerie
-
-
-
-● Faciliter une coordination des soins sécurisée entre
-
-Acteurs de santé ;
-
-● Permettre le partage, entre Acteurs de santé, de
-
-messages, documents et médias relatifs aux Patients
-
-;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Données d’identification et coordonnées ;
-
-- Données de santé partagées dans les
-
-messages/médias : antécédents allergiques,
-
-médicaux et familiaux, données de consultation et
-
-de prescription, données biométriques et
-
-biologiques, imagerie médicale ;
-
-- Contenus partagés et données d’appel : photos,
-
-vidéos, messages vocaux, documents et autres
-
-médias, ainsi que les flux audio/vidéo dans le
-
-cadre des appels.
-
-
-
-Fourniture d’un Service de gestion des documents et
-
-formulaires
-
-
-
-● Créer, envoyer, recevoir, conserver et signer
-
-électroniquement des documents/formulaires ;
-
-● Recueillir les informations nécessaires à la
-
-préparation de votre rendez-vous ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Données d’identification et coordonnées ;
-
-- Carte vitale et/ou numéro de sécurité sociale (NIR)
-
-;
-
-- Informations relatives à la complémentaire santé ;
-
-- Habitudes de vie (ex : activité physiques et
-
-habitudes alimentaires) ;
-
-- Données de santé figurant dans les
-
-documents/formulaires : antécédents allergiques,
-
-médicaux et familiaux, données de consultation et
-
-de prescription, données biométriques et
-
-biologiques, imagerie médicale.
-
-
-
-Fourniture d’un Service de transmission de prescriptions
-
-
-
-● Transmettre de manière sécurisée vos ordonnances
-
-aux pharmaciens ;
-
-● Suivre et partager le statut d’émission/délivrance des
-
-ordonnances ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Données d’identification ;
-
-- Données de santé : antécédents médicaux,
-
-familiaux et allergies, données de consultation,
-
-données de prescription et historique de
-
-d’émission/délivrance des ordonnances ;
-
-- Carte Vitale et/ou Numéro de Sécurité Sociale
-
-(NIR) ;
-
-- Informations relatives à la complémentaire santé.
-
-
-
-Fourniture d’un Service de pré-admission
-
-
-
-● Aider à préparer et gérer votre dossier de
-
-pré-admission ;
-
-● Vous adresser des informations, mises à jour et
-
-rappels relatifs à votre pré-admission ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Données d’identification ;
-
-- Données de santé : antécédents médicaux,
-
-familiaux et allergies, données de consultation et
-
-de prescription, données biométriques et
-
-biologiques ;
-
-- Documents/formulaires que vous fournissez.
-
-Pourquoi les Données personnelles sont-elles utilisées ? Quelles sont les Données personnelles utilisées ?
-
-
-
-Fourniture d’un Service de dictée médicale
-
-
-
-● Transcrire les dictées dans le logiciel de votre Acteur
-
-de santé ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Audio et transcription des dictées :
-
-enregistrements audio et leurs transcriptions ;
-
-- Données du dossier médical : informations
-
-ajoutées à votre dossier médical à partir de
-
-dictées validées.
-
-
-
-Fourniture d’un Service de réseau organisationnel privé
-
-(Doctolib Connect)
-
-
-
-● Aider les équipes de soins à communiquer et à
-
-partager des informations en interne ;
-
-● Gérer le réseau de l’organisation de santé ;
-
-● Améliorer le service (correction des problèmes
-
-techniques, analyses statistiques et anonymisation).
-
-
-
-- Données de santé : antécédents médicaux,
-
-allergiques et familiaux, données de consultation
-
-et de prescription, données biométriques et
-
-biologiques, imagerie médicale ;
-
-- Médias partagés et données d’appel : photos, ainsi
-
-que les flux audio/vidéo dans le cadre des appels.
-
-
-
-Fourniture d’un Service de paiement en ligne
-
-
-
-Traitement des paiements en ligne, fourniture d’une
-
-assistance aux Utilisateurs et activités de prévention de la
-
-fraude.
-
-
-
-- Nom, prénom, nom de naissance ;
-
-- Adresse e-mail ;
-
-- Identifiant du compte Utilisateur ;
-
-- Numéro d’identification de la transaction ;
-
-- Code postal ;
-
-- Données du compte : date et heure de création ;
-
-- Adresse IP ;
-
-- Coordonnées bancaires (pour le paiement en
-
-ligne) ;
-
-- Date et heure de la transaction, montant facturé,
-
-moyen de paiement utilisé.
-
-
-
-Fourniture du service de gestion du parcours de soins des
-
-Patients via les Services Doctolib, le cas échéant
-
-
-
-Suivi des Patients, orientation des Patients vers d’autres
-
-Professionnels de santé, garantie de la bonne prise en charge
-
-des Patients
-
-
-
-- Nom, prénom, sexe ;
-
-- Date de naissance ;
-
-- Lieu de naissance ;
-
-- Historique des rendez-vous ;
-
-- Informations relatives aux rendez-vous ;
-
-- Notes concernant le rendez-vous ;
-
-- Médecin traitant et médecin adresseur
-
-(prescripteur).
-
-
-
-Réclamations et demandes de droits des Patients
-
-
-
-Gestion par les Acteurs de santé des demandes de droit des
-
-Patients concernant les Données à caractère personnel pour
-
-lesquelles les Acteurs de santé agissent en tant que
-
-Responsable de traitement
-
-
-
-- Sexe, Nom, Prénom ;
-
-- Adresse email ;
-
-- Contenu de la demande ;
-
-- Pièce d’identité (lorsque nécessaire).
-
-Pourquoi les Données personnelles sont-elles utilisées ? Quelles sont les Données personnelles utilisées ?
-
-
-
-Envoi d’informations et de recommandations aux Patients
-
-et leurs Proches
-
-
-
-Envoi de communications et d’informations par email au nom
-
-et au choix de l’Acteur de santé (par exemple, email de
-
-bienvenue, absences, campagnes de vaccination, nouveaux
-
-traitements, etc.) et gestion des demandes de désinscription à
-
-la réception de ces communications.
-
-
-
-Sexe, nom, Prénom, Adresse email, Numéro de
-
-téléphone.
-
-
-
-Gestion de l’agenda et de la prise en charge des Patients en
-
-cas de crise sanitaire
-
-
-
-Mise en place d’une organisation adaptée du cabinet ou de
-
-l’établissement de santé en cas de crise sanitaire
-
-
-
-Sexe, nom, Prénom, Informations relatives au
-
-rendez-vous ;
-
-\- Question sur les symptômes ou l’état de santé du Patient
-
-préalablement à la prise de rendez-vous.
-
-
-
-7\. À QUI DOCTOLIB TRANSMET-ELLE VOS DONNÉES ÀCARACTÈRE PERSONNEL ?
-
-
-
-Usage interne: vos Données à caractère personnel peuvent être traitées par les employés duGroupe Doctolib, dans la limite de leurs attributions respectives et ce exclusivement afin deréaliser les finalités de la présente Politique. Tous les employés du Groupe Doctolib qui traitentvos données sont liés par une obligation contractuelle de confidentialité.
-
-
-
-Destinataires et sous-traitants:
-
-
-
-Hébergement : Afin de respecter les dispositions du Code de la santé publique concernant lesDonnées de Santé, Doctolib a recours à Amazon Web Services en tant qu’ Hébergeur de Donnéesde santé (dit “HDS”) bénéficiant de la certification de l’ANS (l’Agence du Numérique en Santé).Pour augmenter la sécurité de tous les Services, Doctolib a décidé d’y déposer toutes lesDonnées personnelles, sans distinction de leur qualification ou non de Données de santé.Doctolib est également certifié HDS “hébergeur infogéreur” depuis le 14 octobre 2021. Cettecertification impose des mesures de sécurité avancées pour la protection des données de santéhébergées, assurant ainsi leur confidentialité.
-
-
-
-Amazon Web Services EMEA (« AWS »), dont le siège social est situé 38 avenue John F. Kennedy,L - 1885 Luxembourg, en tant qu’hébergeur certifié HDS, agit en qualité de sous-traitant deDoctolib pour l’hébergement des données de santé à caractère personnel collectées dans lecadre d’activités de prévention, de diagnostic, de soins ou de suivi social et médico-social,conformément à l’article L. 1111-8 du Code de la santé publique. Les activités réalisées par AWSsont les suivantes : Activité 1 (fourniture et maintien en condition opérationnelle des sitesphysiques hébergeant l’infrastructure matérielle du système d’information utilisé pour traiter desdonnées de santé), Activité 2 (fourniture et maintien en condition opérationnelle del’infrastructure matérielle du système d’information utilisé pour traiter des données de santé),
-
-Activité 3 (fourniture et maintien en condition opérationnelle de l’infrastructure virtuelle dusystème d’information utilisé pour traiter des données de santé), Activité 4 (fourniture et maintienen condition opérationnelle de la plateforme d’hébergement des applications du systèmed’information), Activité 5 (administration et exploitation du système d’information contenant desdonnées de santé) et Activité 6 (sauvegarde des données de santé). AWS ne détient pas laqualification SecNumCloud 3.2.
-
-
-
-Les données à caractère personnel traitées par AWS sont stockées au sein de l’Espaceéconomique européen (EEE), sans aucun accès depuis l’extérieur de l’EEE dans le cadre duservice. La société mère d’AWS est établie aux États-Unis. Dans des cas spécifiques, AWS peutdonc être tenue de se conformer à la loi ou à une injonction valide et contraignante d’une autoritégouvernementale (USA Patriot Act, FISA Section 702, Cloud Act, EO 12333), auquel cas desdonnées à caractère personnel peuvent être consultées depuis l’extérieur de l’EEE, en particulier
-
-depuis les États-Unis, comme décrit ici. AWS Inc. est certifiée au titre du Data Privacy Framework
-
-UE–États-Unis (DPF), reconnu en juillet 2023 par la Commission européenne comme offrant unniveau de protection adéquat des données à caractère personnel.
-
-
-
-Sous-traitants : Doctolib recourt aux services fournis par plusieurs prestataires spécialisés dontla liste est présentée en Annexe 1.A.
-
-
-
-Responsables de traitement indépendants :
-
-
-
-- Lorsque vous activez les Services “Google Maps” vos données sont traitées par GoogleFrance SARL et Google LLC (US) en leur qualité de Responsables de traitementindépendants. Pour plus d’informations sur la façon dont Google traite vos données,
-
-veuillez consulter la Politique de confidentialité de Google.
-
-- Lors de l’achat de Services Companion : Dans le cadre du traitement des demandes deremboursement liées aux achats intégrés effectués via
-
-- l’Apple Store, certaines données relatives à l’achat effectué via l’Apple Store
-
-peuvent être partagées avec Apple Distribution International Ltd. (Irlande) dans leseul but de permettre à Apple de gérer l’abonnement (y compris la facturation etle paiement) et d’évaluer les demandes de remboursement, conformément à la
-
-Politique de confidentialité d’Apple ;
-
-- Google Play Store, les données peuvent être transmises à Google LLC (États-Unis)dans le seul but de permettre à Google de gérer l'abonnement (y compris lafacturation et le paiement) et d’évaluer les demandes de remboursement,
-
-conformément à la Politique de confidentialité de Google.
-
-
-
-L’ENSEMBLE DES DONNÉES DE SANTÉ SONT HÉBERGÉES AU SEIN DE L’UNION EUROPÉENNE.
-
-
-
-Transfert transfrontalier : Afin de fournir ses Services, Doctolib peut avoir recours à desprestataires se situant hors de l’Union européenne. Si le transfert a lieu vers un pays tiers danslequel la législation n'a pas été reconnue comme offrant un niveau de protection adéquat desDonnées personnelles Doctolib veille à ce que les mesures nécessaires soient mises en placeconformément à la Loi Informatique et Libertés et aux articles 46, paragraphes 2 et 3 du ainsiqu’à l’article 49 paragraphe 1 du RGPD, et notamment, lorsque nécessaire à ce que des clausescontractuelles types de l’Union européenne ou des clauses ad hoc équivalentes soient intégréesdans le contrat conclu entre Doctolib et ses prestataires.
-
-Veuillez trouver en cliquant sur ce lien, la représentation des garanties (cartographie des
-
-transferts), conformément aux exigences de la certification Hébergeur de Données de Santé(HDS).
-
-
-
-Autres destinataires:
-
-
-
-- Afin de satisfaire ses obligations légales, Doctolib peut transmettre des Donnéespersonnelles à des autorités publiques ou judiciaires.
-
-- Dans le cadre de l'Assistant Santé, en cas de danger grave vous concernant ouconcernant votre enfant, Doctolib peut, à titre exceptionnel, communiquer lesinformations strictement nécessaires pour vous protéger à des tiers compétents, tels quedes services d'urgence ou des professionnels de santé habilités, afin de sauvegarder vosintérêts vitaux ou ceux de votre enfant.
-
-
-
-8\. QUELS SONT VOS DROITS SUR VOS DONNÉES ÀCARACTÈRE PERSONNEL ?
-
-
+07QUELS SONT VOS DROITS SUR VOS DONNÉES À CARACTÈRE PERSONNEL ?
+---------------------------------------------------------------
 
 1\. Vos droits
+--------------
 
+Conformément au RGPD et à la loi n° 78-17 du 6 janvier 1978, vous disposez des droits suivants sur ces Données à caractère personnel:
 
+Droit d’accès
 
-Conformément au RGPD et à la loi n° 78-17 du 6 janvier 1978, vous disposez des droits suivantssur ces Données personnelles:
+(article 15 RGPD) : vous pouvez à tout moment accéder aux informations personnelles vous concernant et détenues par Doctolib.
 
+Droit de rectification et droit d’effacement
 
+(article 16 RGPD et article 17 du RGPD) : vous pouvez demander la modification ou la suppression de vos Données à caractère personnel.
 
-Droit d’accès (article 15 RGPD) : vous pouvez à tout moment accéder aux informationspersonnelles vous concernant et détenues par Doctolib.
+Droit à la limitation du traitement
 
+(article 18 RGPD) : vous disposez du droit de limiter les traitement effectués sur vos Données à caractère personnel uniquement lorsque l’une des situations suivantes se présente: (i) lorsque vous contestez l’exactitude de vos données, (ii) lorsque vous pensez que le Traitement de vos Données à caractère personnel est illicite, ou (iii) lorsque vous avez besoin de cette limitation pour la constatation, l’exercice ou la défense de vos droits en justice.
 
+Droit à la portabilité des données
 
-Droit de rectification (article 16 RGPD), et droit d’effacement (article 17 du RGPD): vous pouvezdemander la modification ou la suppression de vos Données à caractère personnel.
+(article 20 RGPD): vous avez la possibilité de demander à récupérer les Données à caractère personnel que vous avez fournies à Doctolib, pour un usage personnel ou pour les transmettre à un tiers de votre choix. Uniquement lorsque ces Données à caractère font l’objet de traitements automatisés fondés sur votre consentement ou sur un contrat.
 
+Droit d’opposition
 
+(article 21 RGPD) : vous pouvez vous opposer au traitement de vos Données à caractère personnel à des fins de marketing direct et/ou vous opposer aux traitements effectués sur le fondement de l’intérêt légitime de Doctolib.
 
-Droit à la limitation du traitement (article 18 RGPD) : vous disposez du droit de limiter lestraitement effectués sur vos Données à caractère personnel uniquement lorsque l’une dessituations suivantes se présente: (i) lorsque vous contestez l’exactitude de vos données, (ii)lorsque vous pensez que le traitement de vos Données à caractère personnel est illicite, ou (iii)lorsque vous avez besoin de cette limitation pour la constatation, l’exercice ou la défense de vosdroits en justice.
+Recherche dans le domaine de la santé : Vous pouvez vous opposer à l’utilisation de vos données et de celles de vos proches via notre [formulaire dédié](https://www.doctolib.fr/privacy-settings?open=research_exclusion_form&lid=njy2pr8z3dbs). Cela empêchera toute utilisation future de vos données, sans aucun impact sur votre accès aux services de Doctolib, ni sur votre parcours de soins.
 
+Droit de définir le sort des Données à caractère personnel
 
+après votre mort et de choisir à qui Doctolib devra transférer (ou non) vos Données à caractère personnel à un tiers qu’ils auront préalablement désigné [(en savoir plus)](https://www.cnil.fr/fr/ce-que-change-la-loi-pour-une-republique-numerique-pour-la-protection-des-donnees-personnelles#mortnumerique.). Dès que Doctolib a connaissance de votre décès et à défaut d’instructions de votre part, Doctolib s’engage à supprimer vos Données à caractère personnel, sauf si leur conservation s’avère nécessaire à des fins probatoires ou pour répondre à une obligation légale (telle que la conservation du dossier patient).
 
-Droit à la portabilité des données (article 20 RGPD): vous avez la possibilité de demander àrécupérer les Données à caractère personnel que vous avez fournies à Doctolib, pour un usagepersonnel ou pour les transmettre à un tiers de votre choix. Uniquement lorsque ces Données àcaractère font l’objet de traitements automatisés fondés sur votre consentement ou sur uncontrat.
+Vous avez également le droit de déposer une plainte auprès de l'autorité compétente en matière de protection des données de votre lieu de résidence, de travail ou du lieu où la violation présumée des données a eu lieu. Toutefois, l'établissement principal du groupe Doctolib au sens du RGPD est la société mère Doctolib SAS (France). Par conséquent, pour le traitement transfrontalier des données effectué par Doctolib dans le cadre de ses services, au sens de l'article 56 du RGPD, la Commission nationale de l'informatique et des libertés (CNIL) est l'autorité de contrôle chef de file désignée.
 
-
-
-Droit d’opposition (article 21 RGPD) : vous pouvez vous opposer au traitement de vos Données àcaractère personnel à des fins de marketing direct et/ou vous opposer aux traitements effectuéssur le fondement de l’intérêt légitime de Doctolib.
-
-
-
-Droit de définir le sort des Données à caractère personnel après votre mort et de choisir à quiDoctolib devra communiquer (ou non) vos Données à caractère personnel à un tiers qu’ils auront
-
-préalablement désigné (en savoir plus). Dès que Doctolib a connaissance de votre décès et à
-
-défaut d’instructions de votre part, Doctolib s’engage à détruire vos Données à caractère
-
-personnel, sauf si leur conservation s’avère nécessaire à des fins probatoires ou pour répondre àune obligation légale (telle que la conservation du dossier patient).
-
-
-
-Vous avez également le droit de déposer une plainte auprès de l'Autorité compétente en matièrede protection des données de votre lieu de résidence, de travail ou du lieu où la violationprésumée des données a eu lieu. Toutefois, l'établissement principal du groupe Doctolib au sensdu RGPD est la société mère Doctolib SAS (France). Par conséquent, pour le traitementtransfrontalier des données effectué par Doctolib dans le cadre de ses services, au sens del'article 56 du RGPD, la Commission nationale de l'informatique et des libertés (CNIL) est l'autoritéde contrôle chef de file désignée.
-
-
-
-Pour plus d’information sur vos droits, vous pouvez consulter le site de la CNIL ici
-
-
+Pour plus d’information sur vos droits, vous pouvez consulter le site de la CNIL [ici](https://www.cnil.fr/fr/mes-demarches/les-droits-pour-maitriser-vos-donnees-personnelles)
 
 2\. Comment exercer vos droits
+------------------------------
 
+**2.1.** Pour toutes les demandes concernant des Données à caractère personnel pour lesquelles **Doctolib agit en tant que** **Responsable de traitement (voir Section 4)** :
 
+vous pouvez contacter Doctolib à l’adresse suivante :
 
-2.1. Pour toutes les demandes concernant des Données personnelles pour lesquelles Doctolibagit en tant que Responsable de traitement :
+Doctolib – DPO, 54 quai Charles Pasqua, 92300 Levallois-Perret ou par mail à [contact.dataprivacy@doctolib.com](mailto:contact.dataprivacy@doctolib.com)[**.**](mailto:contact.dataprivacy@doctolib.com)
 
+Dans ce cas, vous devrez indiquer les Données à caractère personnel que vous souhaitez que Doctolib corrige, mette à jour ou supprime.
 
+Lorsque nécessaire ou en cas de doutes raisonnables sur l’identité du requérant, nous pourrons vous demander de vous identifier de manière précise avec une copie d’une pièce d’identité (carte d’identité ou passeport) ou tout autre élément permettant de justifier de votre identité.
 
-Pour plus d’information et pour exercer vos droits, vous pouvez contacter Doctolib à l’adressesuivante :
+**2.2.** Pour toutes les demandes concernant des Données à caractère personnel pour lesquelles **Doctolib agit en tant que** **Sous-traitant (voir Section 5):**
 
+Vous pouvez contacter votre Acteur de santé qui est le Responsable de traitement. A la demande de l’Acteur de santé, nous pourrons l’assister dans les suites à donner à vos demandes . Votre Acteur de santé nous répondra directement.
 
+08COMMENT DOCTOLIB PROTÈGE-T-ELLE VOS DONNÉES?
+----------------------------------------------
 
-Doctolib – DPO, 54 quai Charles Pasqua, 92300 Levallois-Perret ou par mail à
+Nous mettons en œuvre les mesures techniques et organisationnelles appropriées liées à la sécurité conformément aux dispositions prévues par la Loi Informatique et Libertés et le RGPD, et visant à garantir un niveau de sécurité approprié face aux risques présentés par le traitement de vos Données à caractère personnel. Pour évaluer le niveau de sécurité approprié, nous tenons compte des risques pouvant résulter d'une destruction accidentelle ou illicite, d'une corruption, d'une perte, d'une modification, d'une divulgation non autorisée ou de l'accès à des Données à caractère personnel susceptibles d'être transmises, stockées ou autrement traitées, conformément aux dispositions de l'article 32 du RGPD.
 
-contact.dataprivacy@doctolib.com.
+Tous les Acteurs de santé recevant des Données à caractère personnel dans le cadre de leur utilisation des services garantissent leur sécurité et leur confidentialité.
 
+09ET CONCERNANT LES COOKIES ?
+-----------------------------
 
+Lorsque vous naviguez sur la Plateforme ou utilisez les services, nous utilisons des cookies ou autres traceurs sur vos appareils, avec ou sans votre consentement selon leur finalité. Pour en savoir plus et connaître les modalités de refus, consultez notre [Politique en matière de cookies](https://doctolib.legal/Cookie_Policy_FR_B2C) accessible sur notre Plateforme.
 
-Dans ce cas, vous devez indiquer Données personnelles que vous souhaitez que Doctolib corrige,mette à jour ou supprime.
+10DOCTOLIB UTILISE-T-ELLE DES RÉSEAUX SOCIAUX ET DES SITES TIERS ?
+------------------------------------------------------------------
 
+Nous affichons des publicités ciblées sur les réseaux sociaux au travers de programmes proposés par Meta (Facebook et Instagram) et Google. Les sites tiers affichent des publicités pour leurs utilisateurs en fonction des caractéristiques de leurs profils préalablement définis par ces sites et sélectionnées par nos soins. Les données utilisées pour personnaliser les campagnes sont collectées auprès des utilisateurs des réseaux sociaux et des sites tiers.
 
+Sur nos sites web et dans nos newsletters, nous pouvons proposer des liens de partage simples vous permettant de partager du contenu via des services de messagerie. Ces liens ne sont pas des plugins de réseaux sociaux. Avant que vous ne cliquiez sur le lien, aucune donnée n’est transmise aux fournisseurs des services de messagerie via la fonction de partage. Après avoir cliqué sur le lien, vous êtes redirigé vers le service concerné avec un message pré-rempli que vous pouvez librement modifier. Vous décidez si, quoi et à qui vous envoyez. Des données techniques, y compris votre adresse IP, peuvent être transmises aux fournisseurs des services de messagerie. Doctolib ne reçoit aucune information sur le processus d’envoi et n’utilise ni paramètres personnalisés ni suivi de recommandation (referral tracking).
 
-Lorsque nécessaire ou en cas de doutes raisonnables sur l’identité du requérant, il pourra vousêtre demandé de s’identifier de manière précise avec une copie d’une pièce d’identité (carted’identité ou passeport) ou tout autre élément permettant de justifier de son identité.
+11QUELLES SONT LES CONDITIONS D’APPLICATION DE LA POLITIQUE ?
+-------------------------------------------------------------
 
+Nous pouvons modifier ou mettre à jour la Politique afin de prendre en compte toute évolution légale, réglementaire, jurisprudentielle ou encore technique.
 
+En cas de modifications significatives des termes de la Politique concernant les finalités de Traitement, les Données à caractère personnel collectées, l’exercice de vos droits ou le transfert de vos Données à caractère personnel, nous vous en informerons en amont de manière appropriée. À compter de sa date d'entrée en vigueur, la nouvelle Politique de confidentialité s'applique à tout accès et à toute utilisation des services de Doctolib.
 
-2.2. Pour toutes les demandes concernant des Données personnelles pour lesquelles Doctolibagit en tant que Sous-traitant
+L’unique version de la Politique qui fait foi est celle qui se trouve en ligne.
 
+12COMMENT CONTACTER DOCTOLIB POUR DES QUESTIONS LIÉES AU DONNÉES À CARACTÈRE PERSONNEL ?
+----------------------------------------------------------------------------------------
 
-
-Vous pouvez contacter votre Acteur de santé qui agit comme Responsable de traitement.Doctolib, à la demande de l’Acteur de santé, pourra assister ce dernier dans les suites à donneraux demandes adressées par vous mais ne pourra répondre directement aux demandes.
-
-
-
-9\. COMMENT DOCTOLIB PROTÈGE-T-ELLE VOSDONNÉES ?
-
-
-
-Doctolib met en œuvre les mesures techniques et organisationnelles appropriées liées à lasécurité conformément aux dispositions prévues par la Loi Informatique et Libertés et le RGPD, etvisant à garantir un niveau de sécurité approprié face aux risques présentés par le Traitement devos Données à caractère personnel. Pour évaluer le niveau de sécurité approprié, Doctolib tiendracompte des risques pouvant résulter d'une destruction accidentelle ou illicite, d'une corruption,d'une perte, d'une modification, d'une divulgation non autorisée ou de l'accès à des Données àcaractère personnel susceptibles d'être transmises, stockées ou autrement traitées,conformément aux dispositions de l'article 32 du RGPD.
-
-Tous les Acteurs de santé qui reçoivent des Données à caractère personnel dans le cadre de leurutilisation des Services garantissent leur sécurité et leur confidentialité.
-
-
-
-10. ET CONCERNANT LES COOKIES?
-
-
-
-Lorsque vous naviguez sur la Plateforme ou utilisez les Services, Doctolib dépose des cookiessur vos appareils (ordinateurs, smartphone, tablette, etc...) avec ou sans votre consentementselon la finalité des cookies. Les informations relatives aux cookies et aux modalités de refus descookies sont précisées dans la Politique en matière de cookies accessible sur la PlateformeDoctolib.
-
-
-
-11\. DOCTOLIB UTILISE-T-ELLE DES RÉSEAUX SOCIAUX ETDES SITES TIERS?
-
-
-
-1.Connexion aux réseaux sociaux
-
-
-
-Vous pouvez cliquer sur les icônes des réseaux sociaux X (Twitter), Facebook, Linkedin, Medium,Youtube et Instagram présentes sur les Sites ou la Plateforme Doctolib. En cliquant sur cesicônes, vous serez redirigé vers des sites web externes.
-
-
-
-Les réseaux sociaux améliorent la convivialité des Sites ou de la Plateforme Doctolib etcontribuent à leur promotion grâce au partage. Les services de partage de vidéos permettentd'enrichir les Sites ou la Plateforme Doctolib avec du contenu vidéo et d'accroître leur visibilité.
-
-
-
-Lorsque vous cliquez sur ces icônes, Doctolib ne collecte ni ne traite aucune donnée vousconcernant ou concernant les partages que vous effectuez via X (Twitter), Facebook, Linkedin,Medium, Youtube et Instagram. Il s'agit uniquement de liens qui vous renvoient vers les réseauxsociaux lorsque vous cliquez sur les icônes. Lorsque vous êtes redirigé vers les réseaux sociaux,vos interactions avec ceux-ci et les informations qu'ils collectent sont soumises aux paramètresde confidentialité que vous définissez pour chaque réseau social :
-
-
-
-X (Twitter) - États-Unis / Facebook - États-Unis / Linkedin - États-Unis / Medium - États-Unis /YouTube - États-Unis / Instagram - États-Unis.
-
-
-
-2\. Publicité sur les réseaux sociaux et les sites tiers
-
-
-
-Doctolib affiche des publicités ciblées sur les réseaux sociaux au travers de programmesproposés par Meta (Facebook et Instagram) et Google. Les sites tiers affichent des publicitéspour leurs utilisateurs en fonction des caractéristiques de leurs profils préalablement définis parces sites et sélectionnées par Doctolib. Veuillez noter que les données utilisées pourpersonnaliser les campagnes sont celles directement collectées auprès des utilisateurs par lesréseaux sociaux et les sites tiers.
-
-
-
-12.QUI PEUT UTILISER DOCTOLIB? EST-CE QUE LESMINEURS PEUVENT UTILISER DOCTOLIB?
-
-L’Utilisation des Services, à savoir notamment la création d’un Compte Utilisateur est réservéeaux Utilisateurs de plus de quinze (15) ans capables de souscrire à des obligationsconformément à la loi applicable. Il est toutefois précisé que l'Utilisateur mineur ne peutbénéficier des Services disponibles via la Plateforme Doctolib (et notamment des Services dePrise de rendez-vous en ligne, de Téléconsultation et de Demande de Patient) que dans la mesureoù il y est autorisé par la loi applicable, ou doit, le cas échéant, obtenir l'autorisation de sesreprésentants légaux.
-
-
-
-Lorsque l’Utilisateur mineur a moins de quinze (15) ans, seul un Utilisateur majeur, titulaire del’autorité parentale, peut prendre rendez-vous en ligne pour lui.
-
-
-
-Dans le cas du rattachement d’un mineur au compte Utilisateur, l’Utilisateur titulaire de l’autoritéparentale garantit lui avoir fourni les informations relatives au traitement de ses Données àcaractère personnel, en fonction de son niveau de maturité :
-
-
-
-- des informations sur le traitement de ses données à caractère personnel par Doctolib et,le cas échéant, par les Professionnels de santé ;
-
-- la possibilité pour l’Utilisateur mineur de consentir expressément au traitement de sesDonnées personnelles.
-
-13.QUELLES SONT LES CONDITIONS D’APPLICATION DELA POLITIQUE?
-
-
-
-Doctolib est susceptible de modifier, compléter ou mettre à jour la présente Politique afin deprendre en compte toute évolution légale, réglementaire, jurisprudentielle et/ou technique.
-
-
-
-En cas de modifications significatives (relatives aux finalités de traitement, aux Donnéespersonnelles collectées, à l’exercice des droits, au transfert des Données personnelles) destermes de la présente Politique, Doctolib s’engage à vous en informer par tout moyen écrit dansun délai minimum de quinze (15) jours avant leur date de prise d’effet.
-
-
-
-Tout accès et utilisation des Services Doctolib passé ce délai seront soumis aux termes de lanouvelle Politique.
-
-
-
-Vous êtes informé que l’unique version de la Politique qui fait foi est celle qui se trouve en ligne,ce que vous reconnaissez.
-
-
-
-Vous êtes tenus de vous référer à la version en ligne de la Politique à la date de votre accès et dechaque utilisation des Services.
-
-
-
-14. COMMENT CONTACTER DOCTOLIB POUR DESQUESTIONS LIÉES AU DONNÉES À CARACTÈREPERSONNEL ?
-
-
-
-Pour toutes questions ou réclamations concernant le respect par Doctolib de la présentePolitique, ou pour toutes recommandations ou tous commentaires visant à améliorer la qualitéde la présente Politique, vous pouvez contacter Doctolib par écrit à l’adresse suivante : Doctolib –
-
-DPO, 54 quai Charles Pasqua, 92300 Levallois-Perret ou contact.dataprivacy@doctolib.com.
-
-Annexe 1: Liste des Sous-traitants
-
-
-
-Dans le cadre de la fourniture de ses services, Doctolib fait appel à des prestataires qui agissentcomme Sous-traitants au sens du RGPD. Ces derniers peuvent avoir accès aux Données à caractèrepersonnel collectées par Doctolib uniquement dans le cadre et pour les besoins des opérations detraitement mentionnées ci-dessous. Doctolib veille à ce que chacun de ces Sous-traitants mette enplace des mesures techniques et organisationnelles appropriées pour garantir la sécurité et laconfidentialité des données traitées.
-
-En cas de transfert en dehors de l’EEE – Espace économique européen (lorsque le serveur se trouveen dehors de l’EEE) ou en cas de risque d’un tel transfert (lorsque le serveur se trouve dans l’EEE maisque le pays d’origine du prestataire de services se trouve en dehors de l’EEE), Doctolib recourt auxservices du Sous-traitant sur la base d’un instrument de transfert conforme au Règlement général surla protection des données (RGPD) et met en place des mesures supplémentaires pour garantir unniveau de protection des données substantiellement équivalent à celui du RGPD.
-
-Conformément au RGPD et dans un souci de transparence, Doctolib communique ci-dessous la listede ses Sous-traitants en fonction de leur domaine d’activités.
-
-Liste des Sous-traitants utilisés dans la cadre des services Doctolib présentés par catégoriesd’activités.
-
-
-
-Hébergement:
-
-
-
-Sous-traitant Pays d’origine du
-
-prestataire
-
-Localisation des
-
-serveurs Type de tâche effectuée
-
-
-
-Atos France France Hébergement de la clé de chiffrement de
-
-Doctolib
-
-
-
-AWS EMEA
-
-
-
-Maison mère :
-
-États-Unis
-
-Entité contractante :
-
-Irlande
-
-
-
-Union européenne (UE) Hébergement des données de Services
-
-Doctolib
-
-
-
-S3NS États-Unis - France France Hébergement des données des services
-
-Doctolib
-
-
-
-Support:
-
-
-
-Sous-traitant Pays d’origine du
-
-prestataire Localisation des serveurs Type de tâche effectuée
-
-
-
-Webhelp France France Gérer les demandes de support des
-
-Utilisateurs
-
-
-
-Salesforce
-
-
-
-Maison mère :
-
-États-Unis
-
-Entité contractante :
-
-France
-
-
-
-France Gérer la relation client
-
-
-
-Teamviewer Allemagne UE Offrir un service d'assistance à distance
-
-sous supervision de l’Utilisateur
-
-
-
-Walkme Israël Israël - États-Unis
-
-Surveiller, gérer et afficher dans
-
-l'application du contenu à destination des
-
-Utilisateurs
-
-
-
-Atlassian États-Unis Etats-Unis - UE Gérer les demandes de support des
-
-Utilisateurs
-
-
-
-Datadog États-Unis UE Surveiller et investiguer les alertes et
-
-bugs
-
-
-
-Télécom:
-
-
-
-Sous-traitant Pays d’origine du
-
-prestataire
-
-Localisation des
-
-serveurs Type de tâche effectuée
-
-
-
-Iagility France UE Envoi des rappels de rendez-vous à destination
-
-des Patients (sms)
-
-
-
-Sinch Suède UE Envoi des rappels de rendez-vous à destination
-
-des Patients (sms)
-
-SMSMODE
-
-(Calade
-
-technologie)
-
-France UE Envoi des rappels de rendez-vous à destination
-
-des Patients (sms)
-
-
-
-Sendinblue France UE Envoi des rappels de rendez-vous à destination
-
-des Patients (emails)
-
-
-
-Flowmailer Pays-Bas UE Envoi des rappels de rendez-vous à destination
-
-des Patients (emails)
-
-
-
-Survey monkey États-Unis UE Envoi d’enquêtes et questionnaires aux
-
-participants volontaires
-
-
-
-Vonage (Nexmo) États-Unis UE Permet à Doctolib de gérer la transmission
-
-vidéo de la consultation
-
-
-
-Braze États-Unis UE
-
-
-
-Permet à Doctolib de gérer
-
-ses campagnes de
-
-communication avec ses
-
-utilisateurs et d’évaluer
-
-l'impact de ses campagnes
-
-afin d’améliorer le contenu
-
-de ces dernières
-
-
-
-Firebase Cloud
-
-Messaging États-Unis UE / États-Unis
-
-
-
-Permet l’envoi de rappels
-
-des rendez-vous via une
-
-notification in-app ou push
-
-pour les Utilisateurs l’ayant
-
-paramétrés dans leur
-
-système d’exploitation
-
-mobile.
-
-Pour plus d’informations sur
-
-les traitements des données
-
-opérés par Google, vous
-
-pouvez consulter cette page
-
-
-
-Screeb France UE Enquêtes de satisfaction pour améliorer l’usage
-
-des Services Doctolib
-
-
-
-Typeform UE UE Envoi d’enquêtes de satisfaction et
-
-questionnaires
-
-
-
-Analytics/ Cookies:
-
-
-
-Politique en matière de Cookies disponible en pied de page du Site Doctolib.
-
-
-
-Paiement:
-
-
-
-Sous-traitant Pays d’origine du
-
-prestataire
-
-Localisation des
-
-serveurs Type de tâche effectuée
-
-
-
-ADYEN Pays-Bas UE Prestataire de gérer les paiements en ligne
-
-
-
-Sécurité informatique :
-
-
-
-Sous-traitant Pays d’origine du
-
-prestataire
-
-Localisation des
-
-serveurs Type de tâche effectuée
-
-
-
-Cloudflare États-Unis UE
-
-Aide Doctolib à garantir la sécurité de sa
-
-plateforme et à se prémunir contre les attaques
-
-du type CDS et DDos
-
-
-
-Autres :
-
-
-
-Sous-traitant Pays d’origine du
-
-prestataire
-
-Localisation des
-
-serveurs
-
-Catégorie de
-
-service concerné Type de tâche effectuée
-
-
-
-Didomi France UE
-
-Plateforme de
-
-gestion des
-
-consentements
-
-
-
-Aide Doctolib à gérer le
-
-consentement aux Cookies
-
-
-
-Adjust Allemagne UE Mesure d’audience
-
-Permet à Doctolib de mesurer
-
-les performances de ses
-
-campagnes marketing
-
-
-
-Datadog États-Unis États-Unis
-
-Logiciel de contrôle
-
-des performances
-
-d’AWS
-
-
-
-Permet à Doctolib de surveiller
-
-ses infrastructures IT
-
-
-
-Reltio États-Unis États-Unis
-
-Plateforme
-
-d’analyse de
-
-données
-
-
-
-Permet à Doctolib de réaliser
-
-des analyses de données
-
-
-
-Trustpilot Danemark UE Service d’avis Permet à l’utilisateur de laisser
-
-un avis concernant les Services
-
-Doctolib
-
-
-
-Microsoft Azure États-Unis UE
-
-Recherche et
-
-développement des
-
-Services
-
-
-
-Aide Doctolib à traiter et
-
-analyser les données
-
-
-
-Google États-Unis
-
-
-
-Pour obtenir plus
-
-d’informations sur
-
-l’emplacement des
-
-centres de données de
-
-Google, veuillez
-
-consulter la carte
-
-disponible sur cette
-
-page.
-
-
-
-Mesure d’audience
-
-Permet à Doctolib de mesurer
-
-les performances de ses
-
-campagnes publicitaires
-
-
-
-Meta États-Unis
-
-
-
-Pour obtenir plus
-
-d’informations sur
-
-l’emplacement des
-
-centres de données de
-
-Google, veuillez
-
-consulter la carte
-
-disponible sur cette
-
-page.
-
-
-
-Mesure d’audience
-
-Permet à Doctolib de mesurer
-
-les performances de ses
-
-campagnes publicitaires
-
-
-
-Microsoft Azure États-Unis UE Assistants Santé Met à disposition le modèle d’IA
-
-pour l’Assistant Santé
-
-
-
-Google États-Unis UE Assistants Santé Met à disposition le modèle d’IA
-
-pour l’Assistant Santé
-
-
-
-Anthropic États-Unis UE Assistants Santé Met à disposition le modèle d’IA
-
-pour l’Assistant Santé
-
-
-
-RevenuCat États-Unis États-Unis
-
-Services
-
-Companion de
-
-Santé
-
-
-
-Permet à Doctolib de gérer les
-
-abonnements aux Services
-
-Companion de Santé
-
-
-
-Dust France UE
-
-Outil
-
-d’automatisation
-
-par IA
-
-
-
-Permet à Doctolib d’automatiser
-
-certaines tâches internes et
-
-d’améliorer ses processus
-
-opérationnels
+Pour toutes questions, réclamations, recommandations ou commentaires visant le respect ou l’amélioration de la Politique, vous pouvez nous contacter par écrit à l’adresse suivante : Doctolib – DPO, 54 quai Charles Pasqua, 92300 Levallois-Perret ou [contact.dataprivacy@doctolib.com](mailto:contact.dataprivacy@doctolib.fr).
