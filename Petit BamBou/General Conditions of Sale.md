@@ -369,8 +369,11 @@ Les présentes Conditions Générales sont soumises au Droit français.
 
 En cas de difficulté, réclamation ou litige relatif à l’application, l’interprétation, l’exécution ou la cessation des présentes Conditions Générales, l’Utilisateur ou l’Abonné est invité à contacter en priorité le service client de FEELVERYBIEN afin de rechercher une solution amiable. Cette démarche peut être effectuée soit par voie postale à l’adresse du siège social de FEELVERYBIEN, soit par voie électronique à l’adresse de contact suivante : onestlapourvous@petitbambou.com.
 
-L’Utilisateur ou l’Abonné peut également soumettre sa réclamation à la plateforme européenne de règlement en ligne des litiges (RLL), mise en ligne par la Commission européenne, accessible à l'adresse suivante : https://ec.europa.eu/consumers/odr. Une fois la réclamation soumise, la Commission européenne la transmettra aux médiateurs compétents.
+Après réclamation préalable écrite auprès du service client de FEELVERYBIEN et à défaut de solution satisfaisante, l'Abonné agissant en qualité de consommateur peut recourir gratuitement au médiateur de la consommation dont relève FEELVERYBIEN, à savoir : CM2C - Centre de la Médiation de la Consommation des Conciliateurs de Justice  
+Adresse postale : 49, rue de Ponthieu – 75008 Paris, France  
+Site internet : [www.cm2c.net](https://petitbambou.com/fr/www.cm2c.net)  
+Le consommateur peut saisir le médiateur dans les conditions précisées sur son site internet. Le recours à la médiation est facultatif et ne prive pas le consommateur de son droit de saisir les juridictions compétentes.
 
 À défaut de résolution amiable, tout litige relatif à l’interprétation, l’exécution ou la validité des présentes Conditions Générales de Vente sera soumis aux juridictions compétentes françaises.
 
-**Dernière mise à jour : le 01/01/2026.**
+**Dernière mise à jour : le 24/11/2026.**
