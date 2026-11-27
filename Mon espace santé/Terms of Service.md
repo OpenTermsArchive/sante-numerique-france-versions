@@ -194,7 +194,7 @@ Pour exercer son droit d’opposition, l’Usager dispose de deux moyens :
 
 #### 3.3.b Exercer son droit d’opposition via le support téléphonique
 
-L’Usager a également la possibilité de s’opposer à la création de Mon espace santé en contactant le support téléphonique au 3422 (service gratuit + prix d’un appel, disponible de 08h30 à 17h30 du lundi au vendredi).
+L’Usager a également la possibilité de s’opposer à la création de Mon espace santé en contactant le support téléphonique au 3422 (service gratuit + prix d’un appel, disponible de 08h30 à 17h00 du lundi au vendredi).
 
 ### 3.4 Création volontaire de « Mon espace santé »
 
@@ -321,7 +321,7 @@ Si l’Usager décide de réactiver son profil Mon espace santé après l’avoi
 
 Afin de confirmer la demande de clôture du profil Mon espace santé de l’Usager, ce dernier devra saisir son mot de passe.
 
-L’Usager a également la possibilité de clôturer son profil Mon espace santé en contactant le support téléphonique au 3422 (service gratuit + prix d’un appel, disponible de 08h30 à 17h30 du lundi au vendredi).
+L’Usager a également la possibilité de clôturer son profil Mon espace santé en contactant le support téléphonique au 3422 (service gratuit + prix d’un appel, disponible de 08h30 à 17h00 du lundi au vendredi).
 
 #### 3.5.5 Paramètres du compte «Mon espace santé»
 
@@ -655,7 +655,7 @@ L’Usager recevra une notification à l’échéance du rappel, par e-mail et s
 
 En cas de difficulté ou pour toute question relative au service Mon espace santé, l’Usager peut contacter le service d’assistance :
 
-*   Par téléphone au numéro 3422 (service gratuit + prix d’un appel, disponible de 08h30 à 17h30 du lundi au vendredi) ;
+*   Par téléphone au numéro 3422 (service gratuit + prix d’un appel, disponible de 08h30 à 17h00 du lundi au vendredi) ;
 *   Via [ce lien](https://monespacesante.elioz.fr/3.0/?hash=2463c0eea4bd451816831e4affb28061) pour les personnes sourdes, malentendantes ou aphasiques ;
 *   Par internet via le formulaire dédié disponible depuis la rubrique d’aide après connexion à Mon espace santé ([www.monespacesante.fr/](https://www.monespacesante.fr/)).
 
