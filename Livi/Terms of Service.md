@@ -414,7 +414,7 @@ Conditions Générales d'Utilisation et de Vente (CGUV)
 
 **5.1** Créez votre compte avec des informations exactes et à jour. Le compte est **personnel** : ne le partagez pas. Une vérification d'identité peut être demandée avant une consultation, pour votre sécurité.
 
-**5.2** Gardez vos identifiants confidentiels. Si vous pensez qu'un tiers y a accès, prévenez DMS sans délai à _contact@kry.fr_ ou _privacy@kry.fr_.
+**5.2** Gardez vos identifiants confidentiels. Si vous pensez qu'un tiers y a accès, prévenez DMS sans délai à _privacy@kry.fr_.
 
 **5.3** Un seul compte par personne. Il ne doit pas être utilisé par, ni partagé avec ou transféré à une autre personne, même s'il s'agit d'un membre de votre famille. Le caractère personnel du compte Kry est très important pour des considérations de suivi du dossier médical et de vérification de l'adéquation d'identité entre l'utilisateur et le titulaire du compte (identitovigilance). Seule exception à cette règle, les représentants légaux peuvent utiliser leur propre compte pour leurs enfants, à condition que les enfants soient âgés de moins de 16 ans.
 
@@ -440,7 +440,7 @@ Conditions Générales d'Utilisation et de Vente (CGUV)
 
 ### Article 7. Votre droit de changer d'avis (rétractation)
 
-**7.1** Vous disposez de **14 jours** à compter de la confirmation pour vous rétracter de votre contrat avec DMS (Mise en relation), sans justification. Le modèle de formulaire figure en **Annexe**. Vous pouvez aussi nous écrire à contact@kry.fr ou utiliser le bouton « Me rétracter » de votre espace.
+**7.1** Vous disposez de **14 jours** à compter de la confirmation pour vous rétracter de votre contrat avec DMS (Mise en relation), sans justification. Le modèle de formulaire figure en **Annexe**. Vous pouvez aussi contacter [l'équipe d'assistance](https://support.kry.fr/hc/fr-fr/requests/new "lequipe-dassistance") ou utiliser le bouton « Me rétracter » de votre espace.
 
 **7.2** **Si vous voulez que le service commence tout de suite**, vous devez le demander expressément, en cochant **deux cases distinctes**, non cochées par défaut :
 
@@ -545,7 +545,7 @@ Annexe : modèle de formulaire de rétractation
 
 _À remplir et à envoyer uniquement si vous souhaitez vous rétracter._
 
-À l'attention de DMS, 17 rue de la Banque, 75002 Paris, contact@kry.fr :
+À l'attention de DMS, 17 rue de la Banque, 75002 Paris :
 
 Je vous notifie par la présente ma rétractation du contrat portant sur la prestation de services de Mise en relation ci-dessous :
 
@@ -976,7 +976,7 @@ Conditions Générales d'Utilisation et de Vente (CGUV)
 
 **5.1** Créez votre compte avec des informations exactes et à jour. Le compte est **personnel** : ne le partagez pas. Une vérification d'identité peut être demandée avant une consultation, pour votre sécurité.
 
-**5.2** Gardez vos identifiants confidentiels. Si vous pensez qu'un tiers y a accès, prévenez DMS sans délai à _contact@kry.fr_ ou _privacy@kry.fr_.
+**5.2** Gardez vos identifiants confidentiels. Si vous pensez qu'un tiers y a accès, prévenez DMS sans délai à _privacy@kry.fr_.
 
 **5.3** Un seul compte par personne. Il ne doit pas être utilisé par, ni partagé avec ou transféré à une autre personne, même s'il s'agit d'un membre de votre famille. Le caractère personnel du compte Kry est très important pour des considérations de suivi du dossier médical et de vérification de l'adéquation d'identité entre l'utilisateur et le titulaire du compte (identitovigilance). Seule exception à cette règle, les représentants légaux peuvent utiliser leur propre compte pour leurs enfants, à condition que les enfants soient âgés de moins de 16 ans.
 
@@ -1002,7 +1002,7 @@ Conditions Générales d'Utilisation et de Vente (CGUV)
 
 ### Article 7. Votre droit de changer d'avis (rétractation)
 
-**7.1** Vous disposez de **14 jours** à compter de la confirmation pour vous rétracter de votre contrat avec DMS (Mise en relation), sans justification. Le modèle de formulaire figure en **Annexe**. Vous pouvez aussi nous écrire à contact@kry.fr ou utiliser le bouton « Me rétracter » de votre espace.
+**7.1** Vous disposez de **14 jours** à compter de la confirmation pour vous rétracter de votre contrat avec DMS (Mise en relation), sans justification. Le modèle de formulaire figure en **Annexe**. Vous pouvez aussi contacter [l'équipe d'assistance](https://support.kry.fr/hc/fr-fr/requests/new "lequipe-dassistance") ou utiliser le bouton « Me rétracter » de votre espace.
 
 **7.2** **Si vous voulez que le service commence tout de suite**, vous devez le demander expressément, en cochant **deux cases distinctes**, non cochées par défaut :
 
@@ -1107,7 +1107,7 @@ Annexe : modèle de formulaire de rétractation
 
 _À remplir et à envoyer uniquement si vous souhaitez vous rétracter._
 
-À l'attention de DMS, 17 rue de la Banque, 75002 Paris, contact@kry.fr :
+À l'attention de DMS, 17 rue de la Banque, 75002 Paris :
 
 Je vous notifie par la présente ma rétractation du contrat portant sur la prestation de services de Mise en relation ci-dessous :
 
