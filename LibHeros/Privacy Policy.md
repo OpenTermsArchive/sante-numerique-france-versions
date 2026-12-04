@@ -4,7 +4,7 @@ Politique de Confidentialité
 1\. Champ d'application
 -----------------------
 
-LIBHEROS accorde la plus grande importance et le plus grand soin à la protection de la vie privée et des données à caractère personnel, ainsi qu'au respect des dispositions légales en la matière. Cette politique de confidentialité (ci-après « Politique ») a pour objectif de vous fournir une information simple, claire sur les traitements de données à caractère personnel vous concernant, dans le cadre de votre navigation et des opérations réalisées sur nos sites internet.
+libheros accorde la plus grande importance et le plus grand soin à la protection de la vie privée et des données à caractère personnel, ainsi qu'au respect des dispositions légales en la matière. Cette politique de confidentialité (ci-après « Politique ») a pour objectif de vous fournir une information simple, claire sur les traitements de données à caractère personnel vous concernant, dans le cadre de votre navigation et des opérations réalisées sur nos sites internet.
 
 2\. Mise à jour de la présente Politique
 ----------------------------------------
@@ -14,12 +14,12 @@ La présente politique peut régulièrement être mise à jour afin de tenir com
 3\. Responsable de traitement
 -----------------------------
 
-Dans le cadre de votre activité sur le site [https://www.libheros.fr/](https://libheros.fr/) et de la relation que vous entretenez avec LIBHEROS, nous collectons et utilisons des données personnelles. Pour l'ensemble des traitements, LIBHEROS, société par actions simplifiée au capital de 1 673,71 euros € ayant son siège social au 229 rue Saint-Honoré 75001 Paris, immatriculée au RCS de Paris sous le numéro 815 346 655, détermine les moyens et les finalités du traitement. Ainsi, nous agissons en tant que responsable de traitement, au sens de la réglementation du Règlement UE 2016/679 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et de la Loi Informatique et Libertés du 6 janvier 1978 dans sa version modifiée.
+Dans le cadre de votre activité sur le site [https://www.libheros.fr/](https://libheros.fr/) et de la relation que vous entretenez avec libheros, nous collectons et utilisons des données personnelles. Pour l'ensemble des traitements, libheros, société par actions simplifiée au capital de 1 673,71 euros € ayant son siège social au 229 rue Saint-Honoré 75001 Paris, immatriculée au RCS de Paris sous le numéro 815 346 655, détermine les moyens et les finalités du traitement. Ainsi, nous agissons en tant que responsable de traitement, au sens de la réglementation du Règlement UE 2016/679 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et de la Loi Informatique et Libertés du 6 janvier 1978 dans sa version modifiée.
 
 4\. Quelles données collectons-nous et comment ?
 ------------------------------------------------
 
-En parcourant notre site internet et en utilisant nos services à destination des patients ou des collaborateurs d'entreprise, afin notamment de gérer les rendez-vous en ligne avec les professionnels de santé, vous nous transmettez un certain nombre d'informations à votre sujet dont certaines sont de nature à vous identifier (« données personnelles »). La nature et la qualité des données personnelles collectées à votre sujet varient selon les relations que vous entreprenez avec LIBHEROS :
+En parcourant notre site internet et en utilisant nos services à destination des patients ou des collaborateurs d'entreprise, afin notamment de gérer les rendez-vous en ligne avec les professionnels de santé, vous nous transmettez un certain nombre d'informations à votre sujet dont certaines sont de nature à vous identifier (« données personnelles »). La nature et la qualité des données personnelles collectées à votre sujet varient selon les relations que vous entreprenez avec libheros :
 
 *   Données d'identification : par exemple votre identité, votre adresse mail, l'adresse où vous souhaitez que le(s) soin(s) soi(en)t effectué(s), numéro de téléphone, âge, etc.;
 *   Données de connexion : ce sont toutes les informations dont nous avons besoin pour vous permettre d'accéder à votre compte personnel, comme le mot de passe, et autres informations nécessaires à l'authentification et à l'accès à votre compte patient;
@@ -63,7 +63,7 @@ Cependant, ce partage de données n'est réalisé qu'après avoir obtenu votre c
 7\. Vos données sont-elles transférées vers des pays tiers ?
 ------------------------------------------------------------
 
-LIBHEROS s'efforce de conserver les données personnelles en France, et au sein de l'Espace Économique Européen (EEE). Toutefois, certaines données que nous recueillons dans le cadre de nos services sont transférées vers des destinataires situés en dehors de l'EEE. C'est le cas par exemple pour certains de nos prestataires ou sous-traitants qui sont situés en dehors de l'EEE. Lorsque nous transférons vos données personnelles vers ces pays, nous nous assurons que le transfert est effectué :
+libheros s'efforce de conserver les données personnelles en France, et au sein de l'Espace Économique Européen (EEE). Toutefois, certaines données que nous recueillons dans le cadre de nos services sont transférées vers des destinataires situés en dehors de l'EEE. C'est le cas par exemple pour certains de nos prestataires ou sous-traitants qui sont situés en dehors de l'EEE. Lorsque nous transférons vos données personnelles vers ces pays, nous nous assurons que le transfert est effectué :
 
 *   Soit vers un pays assurant un niveau de protection adéquat, c'est-à-dire un niveau de protection équivalent à la règlementation européenne notamment le Règlement Général sur la Protection des données (RGPD)
 *   Soit qu'il est encadré par des garanties juridiques appropriées telles que les Clauses contractuelles types de la Commission Européenne
@@ -71,25 +71,25 @@ LIBHEROS s'efforce de conserver les données personnelles en France, et au sein 
 8\. Combien de temps conservons-nous vos données ?
 --------------------------------------------------
 
-Nous conservons vos données à caractère personnel uniquement pour le temps nécessaire à la réalisation de la finalité pour laquelle nous détenons ces données, afin de répondre à vos besoins ou de remplir nos obligations légales. Ainsi LIBHEROS conserve vos données personnelles :
+Nous conservons vos données à caractère personnel uniquement pour le temps nécessaire à la réalisation de la finalité pour laquelle nous détenons ces données, afin de répondre à vos besoins ou de remplir nos obligations légales. Ainsi libheros conserve vos données personnelles :
 
 *   Le temps nécessaire pour répondre à votre demande ou question lorsque vous nous contactez via le formulaire de contact
 *   13 mois pour les cookies de Hubspot déposés sur votre ordinateur et 13 mois pour les cookies de Matomo
-*   5 ans si vous avez pris un rendez-vous en ligne grâce à la plateforme mise à disposition par LIBHEROS
+*   5 ans si vous avez pris un rendez-vous en ligne grâce à la plateforme mise à disposition par libheros
 *   3 ans à compter du dernier contact avec vous concernant les communications sur les services et offres adaptés à vos besoins
 *   5 ans à compter de la fin de la campagne concernant les données traitées dans le cadre des campagnes de prévention réalisées sur site
 *   5 ans à compter de la fin du projet ou immédiatement à l'issue du projet dans le cadre de projet de recherche clinique, selon ce qui a été convenu avec le promoteur de l'étude
 
 Les durées de conservation varient en fonction de plusieurs facteurs, tels que :
 
-*   Les besoins des activités de LIBHEROS
+*   Les besoins des activités de libheros
 *   Les exigences contractuelles,
 *   Les obligations légales,
 
 9\. Comment garantissons-nous la sécurité de vos données ?
 ----------------------------------------------------------
 
-LIBHEROS s'engage à protéger vos données personnelles contre toute perte, destruction, altération, accès ou divulgation non autorisée. Ainsi, nous mettons en œuvre les mesures techniques et organisationnelles appropriées, au regard de la nature des données et des risques que leur traitement comporte pour préserver la sécurité et la confidentialité de vos données personnelles. Ces mesures peuvent comprendre des pratiques telles que : Des accès limités aux données personnelles par des personnes habilitées, en raison de leurs fonctions, Des garanties contractuelles en cas de recours à un prestataire externe, Des examens réguliers de nos pratiques et procédures, Des mesures de sécurité physiques et/ou logiques (accès sécurisé, procédé d'authentification, copies de sauvegarde, logiciel antivirus, pare-feu, etc.), Le recours à un hébergeur de données de santé certifié HDS.
+libheros s'engage à protéger vos données personnelles contre toute perte, destruction, altération, accès ou divulgation non autorisée. Ainsi, nous mettons en œuvre les mesures techniques et organisationnelles appropriées, au regard de la nature des données et des risques que leur traitement comporte pour préserver la sécurité et la confidentialité de vos données personnelles. Ces mesures peuvent comprendre des pratiques telles que : Des accès limités aux données personnelles par des personnes habilitées, en raison de leurs fonctions, Des garanties contractuelles en cas de recours à un prestataire externe, Des examens réguliers de nos pratiques et procédures, Des mesures de sécurité physiques et/ou logiques (accès sécurisé, procédé d'authentification, copies de sauvegarde, logiciel antivirus, pare-feu, etc.), Le recours à un hébergeur de données de santé certifié HDS.
 
 10\. Quels sont vos droits ?
 ----------------------------
@@ -103,7 +103,7 @@ Sur les données à caractère personnel que nous traitons, vous pouvez exercer 
 *   Un droit de fixer le sort de vos données personnelles après votre décès
 *   Un droit de s'opposer au traitement en invoquant des intérêts légitimes
 *   Un droit de retirer son consentement à tout moment
-*   Un droit à la limitation du traitement : vous avez le droit d'obtenir de LIBHEROS qu'il ne traite plus vos Données à caractère personnel pendant une durée déterminée suivant le motif invoqué pour la limitation tel que visé à l'article 18 du RGPD
+*   Un droit à la limitation du traitement : vous avez le droit d'obtenir de libheros qu'il ne traite plus vos Données à caractère personnel pendant une durée déterminée suivant le motif invoqué pour la limitation tel que visé à l'article 18 du RGPD
 
 Si ces données personnelles sont soumises à des limitations de ce type, nous ne traiterons vos données qu'avec votre consentement, ou en vue d'intenter, de faire valoir ou de nous défendre contre des demandes en justice ;
 
@@ -121,11 +121,11 @@ DPO Consulting, 18 rue Pasquier, 75008 PARIS Lorsque vous nous transmettez une d
 
 ### Qu'est-ce qu'un cookie ?
 
-Un cookie est un petit fichier texte déposé dans les répertoires du navigateur de votre ordinateur, tablette ou téléphone portable. Les cookies peuvent être déposés sur votre appareil lorsque vous visitez un site web et peuvent avoir plusieurs objectifs tels que d'assurer le bon fonctionnement des sites internet et d'obtenir des informations sur les habitudes des visiteurs. Le site internet de LIBHEROS utilise la solution de mesure d'audience [Matomo](https://fr.matomo.org/). Cette solution dépose des cookies d'analyse d'audience qui permettent aux équipes de LIBHEROS de collecter des informations sur la navigation des utilisateurs et d'améliorer son site en conséquence.
+Un cookie est un petit fichier texte déposé dans les répertoires du navigateur de votre ordinateur, tablette ou téléphone portable. Les cookies peuvent être déposés sur votre appareil lorsque vous visitez un site web et peuvent avoir plusieurs objectifs tels que d'assurer le bon fonctionnement des sites internet et d'obtenir des informations sur les habitudes des visiteurs. Le site internet de libheros utilise la solution de mesure d'audience [Matomo](https://fr.matomo.org/). Cette solution dépose des cookies d'analyse d'audience qui permettent aux équipes de libheros de collecter des informations sur la navigation des utilisateurs et d'améliorer son site en conséquence.
 
 ### Des cookies sont-ils déposés lorsque vous naviguez sur le site internet ?
 
-Le site internet de LIBHEROS utilise la solution de mesure d'audience [Matomo](https://fr.matomo.org/). Cette solution dépose des cookies d'analyse d'audience qui permettent aux équipes de LIBHEROS de collecter des informations sur la navigation des utilisateurs et d'améliorer son site en conséquence. LIBHEROS recueille et conserve uniquement les informations liées au trafic sur le site de manière anonyme. Aucune donnée personnelle concernant les utilisateurs n'est recueillie. La solution de mesure d'audience a été configurée en conformité avec le [guide de configuration](https://www.cnil.fr/sites/cnil/files/atoms/files/matomo_analytics_-_exemption_-_guide_de_configuration.pdf) Matomo, afin de rentrer dans le périmètre de l'exemption au recueil du consentement définie par la Commission nationale de l'informatique et des libertés (CNIL). Lors de votre première visite sur le Site internet, un bandeau vous informe de la présence de ces cookies.
+Le site internet de libheros utilise la solution de mesure d'audience [Matomo](https://fr.matomo.org/). Cette solution dépose des cookies d'analyse d'audience qui permettent aux équipes de libheros de collecter des informations sur la navigation des utilisateurs et d'améliorer son site en conséquence. libheros recueille et conserve uniquement les informations liées au trafic sur le site de manière anonyme. Aucune donnée personnelle concernant les utilisateurs n'est recueillie. La solution de mesure d'audience a été configurée en conformité avec le [guide de configuration](https://www.cnil.fr/sites/cnil/files/atoms/files/matomo_analytics_-_exemption_-_guide_de_configuration.pdf) Matomo, afin de rentrer dans le périmètre de l'exemption au recueil du consentement définie par la Commission nationale de l'informatique et des libertés (CNIL). Lors de votre première visite sur le Site internet, un bandeau vous informe de la présence de ces cookies.
 
 ### Cookies utilisés et finalités
 
