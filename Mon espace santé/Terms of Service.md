@@ -194,7 +194,7 @@ Pour exercer son droit d’opposition, l’Usager dispose de deux moyens :
 
 #### 3.3.b Exercer son droit d’opposition via le support téléphonique
 
-L’Usager a également la possibilité de s’opposer à la création de Mon espace santé en contactant le support téléphonique au 3422 (service gratuit + prix d’un appel, disponible de 08h30 à 17h00 du lundi au vendredi).
+L’Usager a également la possibilité de s’opposer à la création de Mon espace santé en contactant le support téléphonique au [3422](tel:3422) (service gratuit + prix d’un appel, disponible de 08h30 à 17h00 du lundi au vendredi).
 
 ### 3.4 Création volontaire de « Mon espace santé »
 
@@ -321,7 +321,7 @@ Si l’Usager décide de réactiver son profil Mon espace santé après l’avoi
 
 Afin de confirmer la demande de clôture du profil Mon espace santé de l’Usager, ce dernier devra saisir son mot de passe.
 
-L’Usager a également la possibilité de clôturer son profil Mon espace santé en contactant le support téléphonique au 3422 (service gratuit + prix d’un appel, disponible de 08h30 à 17h00 du lundi au vendredi).
+L’Usager a également la possibilité de clôturer son profil Mon espace santé en contactant le support téléphonique au [3422](tel:3422) (service gratuit + prix d’un appel, disponible de 08h30 à 17h00 du lundi au vendredi).
 
 #### 3.5.5 Paramètres du compte «Mon espace santé»
 
@@ -655,7 +655,8 @@ L’Usager recevra une notification à l’échéance du rappel, par e-mail et s
 
 En cas de difficulté ou pour toute question relative au service Mon espace santé, l’Usager peut contacter le service d’assistance :
 
-*   Par téléphone au numéro 3422 (service gratuit + prix d’un appel, disponible de 08h30 à 17h00 du lundi au vendredi) ;
+*   Par téléphone au numéro [3422](tel:3422) (service gratuit + prix d’un appel, disponible de 08h30 à 17h00 du lundi au vendredi) ;
+*   Depuis l'étranger au numéro [+33184903422](tel:+33184903422)
 *   Via [ce lien](https://monespacesante.elioz.fr/3.0/?hash=2463c0eea4bd451816831e4affb28061) pour les personnes sourdes, malentendantes ou aphasiques ;
 *   Par internet via le formulaire dédié disponible depuis la rubrique d’aide après connexion à Mon espace santé ([www.monespacesante.fr/](https://www.monespacesante.fr/)).
 
@@ -838,7 +839,7 @@ Le service Mon espace santé est un espace personnel auquel accède l’Usager, 
 
 La saisie de l’identifiant et du mot de passe permet de protéger les données de l’Usager en en limitant l’accès. L’Usager est invité à ne jamais communiquer à un tiers son identifiant et son mot de passe.
 
-Si l’Usager constate que les informations présentes dans Mon espace santé ne sont pas les siennes ou si elles contiennent une erreur, il doit en informer immédiatement la Caisse Nationale de l’Assurance Maladie via l’appel du service Support au 3422.
+Si l’Usager constate que les informations présentes dans Mon espace santé ne sont pas les siennes ou si elles contiennent une erreur, il doit en informer immédiatement la Caisse Nationale de l’Assurance Maladie via l’appel du service Support au [3422](tel:3422).
 
 L’utilisation frauduleuse de l’identifiant et du mot de passe d’un tiers Usager du service peut causer un préjudice et entraîner des poursuites pénales.
 
