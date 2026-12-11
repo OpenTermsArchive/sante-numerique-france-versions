@@ -1,7 +1,7 @@
 Conditions générales d’utilisation et de vente
 ==============================================
 
-_Version 26.11.2026_
+_Version 10.12.2026_
 
 Les présentes conditions générales d'utilisation et de vente (CGUV) sont destinées à encadrer l'utilisation de la solution Kry et les services qui y sont liés. Avant de commencer à utiliser les services Kry, opérant préalablement sous le nom de Livi sur l'application Kry (App Kry) ou le site internet (web App), veuillez lire ces conditions générales qui contiennent des informations importantes, notamment :
 
@@ -432,27 +432,23 @@ Conditions Générales d'Utilisation et de Vente (CGUV)
 
 **6.4** **Mode de paiement.** Carte bancaire via un prestataire de paiement sécurisé. DMS ne stocke pas vos numéros de carte. Une empreinte bancaire correspondant au montant maximal de la consultation (honoraires) peut être demandée pour garantir le paiement.
 
-**6.5** **Annulation et absence**. En cas de non-présentation à une Téléconsultation sans annulation préalable, DMS France se réserve le droit d'appliquer des frais de réservation non honorée pouvant aller jusqu'à 16 euros. Ces frais, distincts des honoraires du Prestataire de soins, correspondent aux coûts de mise à disposition du créneau réservé et ne rémunèrent aucun acte médical. Ils sont rappelés lors de la prise de rendez-vous et l'utilisateur reçoit, conformément à l'article 6.1, un rappel de son rendez-vous avant l'horaire prévu. L'annulation d’une Consultation ne met pas fin à la formule 30 jours, qui se poursuit jusqu'à votre résiliation (6.8).
+**6.5** **Annulation et absence**. En cas de non-présentation à une Consultation sans annulation préalable, DMS se réserve le droit d'appliquer des frais de réservation non honorée pouvant aller jusqu'à 16 euros. Ces frais, distincts des honoraires du Professionnel, correspondent aux coûts de mise à disposition du créneau réservé et ne rémunèrent aucun acte médical. Ils sont rappelés lors de la prise de rendez-vous et l'utilisateur reçoit un rappel de son rendez-vous avant l'horaire prévu. L'annulation d’une Consultation ne met pas fin à la formule 30 jours, qui se poursuit jusqu'à son terme.
 
 **6.6** Une facture détaillée est disponible dans votre espace, pour chacun des deux montants.
 
-**6.7 Formule 30 jours.** Au tarif de **16 € TTC**. Il démarre à votre première Mise en relation, que vous confirmez par le bouton « Confirmer et payer », il couvre un nombre illimité de Mises en relation. Il ne comprend jamais les Honoraires.
+**6.7 Formule 30 jours.** Au tarif de **16 € TTC**. Elle démarre à votre première Mise en relation, que vous confirmez par le bouton « Confirmer et payer », elle couvre un nombre illimité de Mises en relation. Elle ne comprend jamais les Honoraires.
 
 ### Article 7. Votre droit de changer d'avis (rétractation)
 
-**7.1** Vous disposez de **14 jours** à compter de la confirmation pour vous rétracter de votre contrat avec DMS (Mise en relation), sans justification. Le modèle de formulaire figure en **Annexe**. Vous pouvez aussi contacter [l'équipe d'assistance](https://support.kry.fr/hc/fr-fr/requests/new "lequipe-dassistance") ou utiliser le bouton « Me rétracter » de votre espace.
+**7.1** Vous disposez de **14 jours** à compter de la confirmation pour vous rétracter de votre contrat avec DMS (Mise en relation), sans justification, en nous contactant sur [support.kry.fr](https://support.kry.fr/hc/fr-fr/requests/new "supportkryfr").
 
-**7.2** **Si vous voulez que le service commence tout de suite**, vous devez le demander expressément, en cochant **deux cases distinctes**, non cochées par défaut :
-
-☐ « Je demande que la Formule 30 jours commence immédiatement, avant la fin du délai de rétractation. »
-
-☐ « Je reconnais que je perdrai mon droit de rétractation lorsque le service aura été entièrement exécuté. »
+**7.2** **En poursuivant votre parcours avec Kry Connect, vous renoncez expressément au bénéfice de ce droit de rétractation.**
 
 **7.3** **Un service exécuté ou non.** Le service de Mise en relation est exécuté dès qu'une première Mise en relation a été effectuée.
 
-**Avant la première Mise en relation** : vous pouvez vous rétracter, et les sommes éventuellement versées vous sont remboursées intégralement sous 14 jours, par le même moyen de paiement.
+**Avant la première Mise en relation** : vous pouvez vous rétracter, en nous contactant sur [support.kry.fr](https://support.kry.fr/hc/fr-fr/requests/new "supportkryfr") et les sommes éventuellement versées vous sont remboursées intégralement sous 14 jours, par le même moyen de paiement.
 
-**Après la première Mise en relation** : le service est entièrement exécuté, vous perdez votre droit de rétractation et aucun remboursement n'est dû.
+**Après la première Mise en relation** : le service est entièrement exécuté, il n'est plus possible d'exercer votre droit de rétractation et aucun remboursement n'est dû.
 
 **7.4** Le droit de rétractation ne s'applique pas aux Honoraires dus au Professionnel pour une Consultation déjà réalisée à votre demande. Ils relèvent de votre relation avec lui.
 
@@ -563,7 +559,7 @@ Je vous notifie par la présente ma rétractation du contrat portant sur la pres
 Conditions générales d’utilisation et de vente
 ==============================================
 
-_Version 26.11.2026_
+_Version 10.12.2026_
 
 Les présentes conditions générales d'utilisation et de vente (CGUV) sont destinées à encadrer l'utilisation de la solution Kry et les services qui y sont liés. Avant de commencer à utiliser les services Kry, opérant préalablement sous le nom de Livi sur l'application Kry (App Kry) ou le site internet (web App), veuillez lire ces conditions générales qui contiennent des informations importantes, notamment :
 
@@ -994,27 +990,23 @@ Conditions Générales d'Utilisation et de Vente (CGUV)
 
 **6.4** **Mode de paiement.** Carte bancaire via un prestataire de paiement sécurisé. DMS ne stocke pas vos numéros de carte. Une empreinte bancaire correspondant au montant maximal de la consultation (honoraires) peut être demandée pour garantir le paiement.
 
-**6.5** **Annulation et absence**. En cas de non-présentation à une Téléconsultation sans annulation préalable, DMS France se réserve le droit d'appliquer des frais de réservation non honorée pouvant aller jusqu'à 16 euros. Ces frais, distincts des honoraires du Prestataire de soins, correspondent aux coûts de mise à disposition du créneau réservé et ne rémunèrent aucun acte médical. Ils sont rappelés lors de la prise de rendez-vous et l'utilisateur reçoit, conformément à l'article 6.1, un rappel de son rendez-vous avant l'horaire prévu. L'annulation d’une Consultation ne met pas fin à la formule 30 jours, qui se poursuit jusqu'à votre résiliation (6.8).
+**6.5** **Annulation et absence**. En cas de non-présentation à une Consultation sans annulation préalable, DMS se réserve le droit d'appliquer des frais de réservation non honorée pouvant aller jusqu'à 16 euros. Ces frais, distincts des honoraires du Professionnel, correspondent aux coûts de mise à disposition du créneau réservé et ne rémunèrent aucun acte médical. Ils sont rappelés lors de la prise de rendez-vous et l'utilisateur reçoit un rappel de son rendez-vous avant l'horaire prévu. L'annulation d’une Consultation ne met pas fin à la formule 30 jours, qui se poursuit jusqu'à son terme.
 
 **6.6** Une facture détaillée est disponible dans votre espace, pour chacun des deux montants.
 
-**6.7 Formule 30 jours.** Au tarif de **16 € TTC**. Il démarre à votre première Mise en relation, que vous confirmez par le bouton « Confirmer et payer », il couvre un nombre illimité de Mises en relation. Il ne comprend jamais les Honoraires.
+**6.7 Formule 30 jours.** Au tarif de **16 € TTC**. Elle démarre à votre première Mise en relation, que vous confirmez par le bouton « Confirmer et payer », elle couvre un nombre illimité de Mises en relation. Elle ne comprend jamais les Honoraires.
 
 ### Article 7. Votre droit de changer d'avis (rétractation)
 
-**7.1** Vous disposez de **14 jours** à compter de la confirmation pour vous rétracter de votre contrat avec DMS (Mise en relation), sans justification. Le modèle de formulaire figure en **Annexe**. Vous pouvez aussi contacter [l'équipe d'assistance](https://support.kry.fr/hc/fr-fr/requests/new "lequipe-dassistance") ou utiliser le bouton « Me rétracter » de votre espace.
+**7.1** Vous disposez de **14 jours** à compter de la confirmation pour vous rétracter de votre contrat avec DMS (Mise en relation), sans justification, en nous contactant sur [support.kry.fr](https://support.kry.fr/hc/fr-fr/requests/new "supportkryfr").
 
-**7.2** **Si vous voulez que le service commence tout de suite**, vous devez le demander expressément, en cochant **deux cases distinctes**, non cochées par défaut :
-
-☐ « Je demande que la Formule 30 jours commence immédiatement, avant la fin du délai de rétractation. »
-
-☐ « Je reconnais que je perdrai mon droit de rétractation lorsque le service aura été entièrement exécuté. »
+**7.2** **En poursuivant votre parcours avec Kry Connect, vous renoncez expressément au bénéfice de ce droit de rétractation.**
 
 **7.3** **Un service exécuté ou non.** Le service de Mise en relation est exécuté dès qu'une première Mise en relation a été effectuée.
 
-**Avant la première Mise en relation** : vous pouvez vous rétracter, et les sommes éventuellement versées vous sont remboursées intégralement sous 14 jours, par le même moyen de paiement.
+**Avant la première Mise en relation** : vous pouvez vous rétracter, en nous contactant sur [support.kry.fr](https://support.kry.fr/hc/fr-fr/requests/new "supportkryfr") et les sommes éventuellement versées vous sont remboursées intégralement sous 14 jours, par le même moyen de paiement.
 
-**Après la première Mise en relation** : le service est entièrement exécuté, vous perdez votre droit de rétractation et aucun remboursement n'est dû.
+**Après la première Mise en relation** : le service est entièrement exécuté, il n'est plus possible d'exercer votre droit de rétractation et aucun remboursement n'est dû.
 
 **7.4** Le droit de rétractation ne s'applique pas aux Honoraires dus au Professionnel pour une Consultation déjà réalisée à votre demande. Ils relèvent de votre relation avec lui.
 
