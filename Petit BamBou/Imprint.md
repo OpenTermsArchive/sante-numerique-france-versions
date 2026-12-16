@@ -12,7 +12,7 @@ Urban Lodge, Bâtiment A,
 59650 Villeneuve-d'Ascq,  
 FRANCE
 
-E-mail : [info@petitbambou.com](mailto:info@petitbambou.com)
+E-mail : [contact@petitbambou.com](mailto:contact@petitbambou.com)
 
 Téléphone : [+33 (0) 3 67 21 32 89](tel:+33367213289)
 
@@ -22,7 +22,7 @@ Numéro d’identification à la TVA: FR 039 223 00538
 
 Site réalisé par : FEELVERYBIEN, SAS
 
-Responsable de publication : Ludovic Dujardin, [info@petitbambou.com](mailto:info@petitbambou.com)
+Responsable de publication : Ludovic Dujardin, [contact@petitbambou.com](mailto:contact@petitbambou.com)
 
 Hébergeurs :  
 OVH (RCS Lille Métropole, France, 424 761 419 00045)  
