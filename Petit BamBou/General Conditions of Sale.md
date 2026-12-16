@@ -122,7 +122,7 @@ Afin d’assurer une information claire et sans ambiguïté, l’Utilisateur ser
 
 Toute souscription à l’offre étudiante est définitive et non remboursable, sauf en cas de motifs exceptionnels prévus par la loi.
 
-Pour toute question relative à l’éligibilité ou au processus de validation de l’offre étudiante, l’Utilisateur est invité à consulter les conditions générales d’utilisation de UNiDAYS ou à contacter notre service client à l’adresse suivante : onestlapourvous@petitbambou.com.
+Pour toute question relative à l’éligibilité ou au processus de validation de l’offre étudiante, l’Utilisateur est invité à consulter les conditions générales d’utilisation de UNiDAYS ou à contacter notre service client à l’adresse suivante : contact@petitbambou.com.
 
 ### 4.3 Offre Famille
 
@@ -199,7 +199,7 @@ Sauf dispositions contraires prévues aux présentes, l’Abonné s’interdit d
 
 ### 4.7 Service relation client
 
-Pour toute question relative à l’Abonnement, à l’accès ou à l’utilisation des Services, l’Abonné peut contacter le service client de FEELVERYBIEN à l’adresse e-mail suivante : onestlapourvous@petitbambou.com.
+Pour toute question relative à l’Abonnement, à l’accès ou à l’utilisation des Services, l’Abonné peut contacter le service client de FEELVERYBIEN à l’adresse e-mail suivante : contact@petitbambou.com.
 
 Les coordonnées de contact du service client, notamment les adresses de courrier électronique dédiées à chaque univers applicatif, sont mises à disposition de l’Utilisateur au sein des Supports.
 
@@ -277,7 +277,7 @@ L’Abonné est également informé que, bien que l’Abonnement soit unique et 
 
 La résiliation de l’Abonnement s’effectue selon les modalités mises à disposition sur le Support utilisé lors de la souscription. Elle peut notamment être réalisée via les paramètres du Compte ou, le cas échéant, par l’intermédiaire des outils de gestion proposés par les plateformes de distribution tierces lorsque l’Abonnement a été souscrit par leur intermédiaire.
 
-Il est également possible de demander la résiliation de son Abonnement en contactant le service client de FEELVERYBIEN à l’adresse e-mail suivante : onestlapourvous@petitbambou.com.
+Il est également possible de demander la résiliation de son Abonnement en contactant le service client de FEELVERYBIEN à l’adresse e-mail suivante : contact@petitbambou.com.
 
 Lorsque l’Abonnement est souscrit via un Site édité par FEELVERYBIEN, l’Abonné peut gérer et résilier son Abonnement depuis les paramètres de son Compte accessibles sur les Sites et, le cas échéant, via certaines Applications.
 
@@ -367,7 +367,7 @@ Les présentes Conditions Générales sont soumises au Droit français.
 
 Étant présente dans plusieurs pays, FEELVERYBIEN met à disposition des traductions des présentes Conditions Générales en différentes langues à titre informatif. En cas de divergence, de contradiction ou de difficulté d’interprétation entre une version traduite et la version française, seule la version rédigée en langue française fait foi.
 
-En cas de difficulté, réclamation ou litige relatif à l’application, l’interprétation, l’exécution ou la cessation des présentes Conditions Générales, l’Utilisateur ou l’Abonné est invité à contacter en priorité le service client de FEELVERYBIEN afin de rechercher une solution amiable. Cette démarche peut être effectuée soit par voie postale à l’adresse du siège social de FEELVERYBIEN, soit par voie électronique à l’adresse de contact suivante : onestlapourvous@petitbambou.com.
+En cas de difficulté, réclamation ou litige relatif à l’application, l’interprétation, l’exécution ou la cessation des présentes Conditions Générales, l’Utilisateur ou l’Abonné est invité à contacter en priorité le service client de FEELVERYBIEN afin de rechercher une solution amiable. Cette démarche peut être effectuée soit par voie postale à l’adresse du siège social de FEELVERYBIEN, soit par voie électronique à l’adresse de contact suivante : contact@petitbambou.com.
 
 Après réclamation préalable écrite auprès du service client de FEELVERYBIEN et à défaut de solution satisfaisante, l'Abonné agissant en qualité de consommateur peut recourir gratuitement au médiateur de la consommation dont relève FEELVERYBIEN, à savoir : CM2C - Centre de la Médiation de la Consommation des Conciliateurs de Justice  
 Adresse postale : 49, rue de Ponthieu – 75008 Paris, France  
