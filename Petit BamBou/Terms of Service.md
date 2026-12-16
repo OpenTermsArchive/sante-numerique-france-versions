@@ -105,7 +105,7 @@ L’Utilisateur s’engage à préserver la confidentialité de ses identifiants
 
 L’Utilisateur est informé que l’utilisation de fonctionnalités de mémorisation automatique des données de connexion peut présenter des risques en matière de sécurité, notamment en cas d’utilisation d’un équipement partagé et/ou non sécurisé. Il lui appartient, le cas échéant, d’en apprécier l’opportunité et d’en assumer les conséquences.
 
-En cas de perte, de vol, de divulgation ou d’utilisation frauduleuse de ses identifiants de connexion, l’Utilisateur s’engage à en informer FEELVERYBIEN dans les meilleurs délais et à procéder, sans attendre, à la modification de son mot de passe via les fonctionnalités mises à disposition sur les Supports ou en contactant le service client de FEELVERYBIEN à l’adresse e-mail suivante : [onestlapourvous@petitbambou.com](mailto:onestlapourvous@petitbambou.com).
+En cas de perte, de vol, de divulgation ou d’utilisation frauduleuse de ses identifiants de connexion, l’Utilisateur s’engage à en informer FEELVERYBIEN dans les meilleurs délais et à procéder, sans attendre, à la modification de son mot de passe via les fonctionnalités mises à disposition sur les Supports ou en contactant le service client de FEELVERYBIEN à l’adresse e-mail suivante : [contact@petitbambou.com](mailto:contact@petitbambou.com).
 
 Le Compte est personnel et ne peut être cédé, transféré ou mis à disposition d’un tiers, sauf dans les cas expressément prévus par les présentes Conditions Générales d’Utilisation.
 
@@ -291,7 +291,7 @@ Les présentes Conditions Générales d’Utilisation sont soumises au Droit fra
 
 Étant présente dans plusieurs pays, FEELVERYBIEN met à disposition des traductions des présentes Conditions Générales en différentes langues à titre informatif. En cas de divergence, de contradiction ou de difficulté d’interprétation entre une version traduite et la version française, seule la version rédigée en langue française fait foi.
 
-En cas de difficulté, réclamation ou litige relatif à l’application, l’interprétation, l’exécution ou la cessation des présentes Conditions Générales, l’Utilisateur est invité à contacter en priorité le service client de FEELVERYBIEN afin de rechercher une solution amiable. Cette démarche peut être effectuée soit par voie postale à l’adresse du siège social de FEELVERYBIEN, soit par voie électronique à l’adresse de contact suivante : [onestlapourvous@petitbambou.com](mailto:onestlapourvous@petitbambou.com).
+En cas de difficulté, réclamation ou litige relatif à l’application, l’interprétation, l’exécution ou la cessation des présentes Conditions Générales, l’Utilisateur est invité à contacter en priorité le service client de FEELVERYBIEN afin de rechercher une solution amiable. Cette démarche peut être effectuée soit par voie postale à l’adresse du siège social de FEELVERYBIEN, soit par voie électronique à l’adresse de contact suivante : [contact@petitbambou.com](mailto:contact@petitbambou.com).
 
 Pour les litiges entrant dans le champ de la médiation de la consommation, après réclamation préalable écrite auprès du service client de FEELVERYBIEN et à défaut de solution satisfaisante, l’Utilisateur agissant en qualité de consommateur peut recourir gratuitement au médiateur de la consommation dont relève FEELVERYBIEN, à savoir :  
 CM2C - Centre de la Médiation de la Consommation des Conciliateurs de Justice  
